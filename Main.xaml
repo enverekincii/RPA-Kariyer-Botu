@@ -137,7 +137,7 @@
       <x:Boolean x:Key="ShouldExpandAll">True</x:Boolean>
     </scg:Dictionary>
   </sap:WorkflowViewStateService.ViewState>
-  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="763.2,13795.2" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="814,13795.2" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="sd2:DataTable" Name="SonucTablosu" />
       <Variable x:TypeArguments="ui:UiElement" Name="outputElement">
@@ -829,7 +829,7 @@
                             </ActivityAction>
                           </uix:NForEachUiElement.Body>
                           <uix:NForEachUiElement.Target>
-                            <uix:TargetAnchorable BrowserURL="https://www.linkedin.com/jobs/search/?currentJobId=4401603412&amp;keywords=rpa" ContentHash="WiWT3uUN70uKokdyMlM1Tg" DesignTimeRectangle="255, -2859, 610, 3756" ElementType="List" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='main' tag='UL' /&gt;" Guid="eda47012-17c8-4529-8719-eb15a2e595cf" InformativeScreenshot="b68dfa289a35dfad1e93000f5b7b9c1f.jpg" Reference="7VZTF7brdUePJe1ah2G08w/ctKjfSsyKUycsGz1FRfuTw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*rpa Bölgesindeki İş İlanları | LinkedIn' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                            <uix:TargetAnchorable BrowserURL="https://www.linkedin.com/jobs/search/?currentJobId=4401603412&amp;keywords=rpa" ContentHash="FrO0HBy6X0O8RP93WpDlPA" DesignTimeRectangle="255, -2859, 610, 3756" ElementType="List" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='main' tag='UL' /&gt;" Guid="eda47012-17c8-4529-8719-eb15a2e595cf" InformativeScreenshot="b68dfa289a35dfad1e93000f5b7b9c1f.jpg" Reference="7VZTF7brdUePJe1ah2G08w/ctKjfSsyKUycsGz1FRfuTw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*Bölgesindeki İş İlanları | LinkedIn' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
                           </uix:NForEachUiElement.Target>
                           <uix:NForEachUiElement.Variables>
                             <Variable x:TypeArguments="ui:UiElement" Name="CurrentElement" />
