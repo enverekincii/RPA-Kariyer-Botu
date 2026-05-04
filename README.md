@@ -26,16 +26,16 @@ Input: Robot kullanıcıdan "Meslek" ve "Anahtar Kelime" bilgilerini alır.
 
 Navigation: İlgili web sitelerine giriş yapılarak arama kriterleri girilir.
 
-Extraction: Find Children ve For Each UI Element yapılarıyla ilanlar tek tek taranır.
+Extraction: For Each UI Element yapılarıyla ilanlar tek tek taranır.
 
 Cleaning: Çekilen ham metinler .Trim ve Regex fonksiyonları ile temizlenir.
 
-Reporting: Elde edilen temiz veriler Append Range ile Excel dosyasına yazılır.
+Reporting: Elde edilen temiz veriler Excel dosyasına yazılır.
 
 ⚙️ Kurulum ve Çalıştırma
 Projeyi bilgisayarınıza klonlayın.
 
-UiPath Studio ile Main.xaml dosyasını açın.
+UiPath Studio ile .xaml dosyasını açın.
 
 Gerekli paketlerin (UIAutomation, Excel vb.) yüklü olduğundan emin olun.
 
