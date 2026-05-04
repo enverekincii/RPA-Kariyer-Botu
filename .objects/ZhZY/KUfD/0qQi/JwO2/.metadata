@@ -1,0 +1,14 @@
+﻿{
+  "Name": "PDF",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "JwO27hkDHEWT-mz56h5qFQ",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/JwO27hkDHEWT-mz56h5qFQ",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/0qQip_97gEaZcTvntgM3Eg",
+  "Created": "2026-04-24T08:31:42.131983Z",
+  "Updated": "2026-04-24T08:31:42.131983Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

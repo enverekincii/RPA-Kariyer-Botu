@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="nIpQxyiaM0i6UnHdCSbELw" Reference="7VZTF7brdUePJe1ah2G08w/wnolNTLqFE-R8vTy1Mn3tQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/view/4398251532" CVScreenId="c3a52f2d-d78e-4ee3-8588-17e5cce4473b" CvTextArea="296, 471, 86, 17" CvTextArgument="61 yıl önce" CvType="Text" DesignTimeRectangle="299, 468, 83, 22" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='61 yıl önce' parentid='workspace' tag='SPAN' /&gt;" Guid="8fe621ff-4d98-4c37-9548-f02244a69129" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*| * | LinkedIn' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="285, 356, 929, 161" FuzzySelectorArgument="&lt;webctrl type='' parentid='workspace' tag='DIV' class='defd8bea cbd4d72a fc3d3814 _9084e637 e2601772 c9cbd3eb _883b96c8' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='NGSS&amp;#xA;&amp;#xA; &amp;#xA;&amp;#xA; · 61 yıl önce · 100’den fazla başvuru&amp;#xA;&amp;#xA;Başvuranlar aktif olarak inceleniyor' /&gt;" Guid="1638340b-062f-4592-98a2-8f339a0b4d62" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="06293362adc7431c621f053b7317e6a3.jpg" xmlns="">0sshcEfaqH0Gm7qdD2cXAGA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

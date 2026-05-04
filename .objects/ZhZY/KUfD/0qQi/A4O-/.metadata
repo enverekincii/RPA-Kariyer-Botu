@@ -1,0 +1,17 @@
+﻿{
+  "Name": "ISS TürkiyeIT – RPA App…",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "A4O-5xYjfUm1WWvVIoHT0g",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/A4O-5xYjfUm1WWvVIoHT0g",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/0qQip_97gEaZcTvntgM3Eg",
+  "Created": "2026-04-24T12:19:06.8118085Z",
+  "Updated": "2026-04-24T12:24:41.2643618Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

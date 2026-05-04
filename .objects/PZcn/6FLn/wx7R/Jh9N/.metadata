@@ -1,0 +1,17 @@
+﻿{
+  "Name": "accessible",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "Jh9N9OVaMUiLjIL4TcEYzw",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/Jh9N9OVaMUiLjIL4TcEYzw",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/wx7RzLtODkuNEnZBM9OkYQ",
+  "Created": "2026-04-30T06:03:45.4058375Z",
+  "Updated": "2026-04-30T06:04:49.8676013Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

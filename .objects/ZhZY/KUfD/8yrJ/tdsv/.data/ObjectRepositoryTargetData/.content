@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="7HgRoL80QU66c7Qmyx05lg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs" CVScreenId="a9c692c7-d1ce-469e-af65-399603446ebc" CvTextArea="1017, 262, 42, 16" CvTextArgument="İlanları" CvType="Text" DesignTimeRectangle="1001, 263, 58, 20" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='İş İlanları' tag='SPAN' /&gt;" Guid="d91828bc-74ee-4955-b8ae-1adc9d553f42" ScopeSelectorArgument="&lt;html app='chrome.exe' title='İş İlanları | LinkedIn' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="a9c692c7-d1ce-469e-af65-399603446ebc" CvElementArea="1014, 231, 33, 29" CvType="Icon" DesignTimeRectangle="1017, 235, 27, 23" ElementType="Icon" FullSelectorArgument="&lt;webctrl parentid='job-active-medium' tag='path' /&gt;" Guid="83040f12-8ca6-42e1-9fbf-0999233f2415" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAB8AAAAbCAYAAACEP1QvAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAHDSURBVEhL7ZW7rgFRFIa9hojGpaBzSXgBj6A3hYioNAqNWohEofUAopkRCf0oJBIhoZRoBFGIhIRgnawp9jF77WFy7HM050++aq9/fTLm4rjf7/ApHPDB2Jbv93tQVRXq9TpUq1UTtVoN2u02rNdrvvY0tuTD4RCCwSA4nc6n+Hw+6PV6fN0ytuShUIiIrPB4PHA4HPgVwryU73Y7tjifz8PpdOJH4HK5QKVSYXPj8ZgfEealfDabsaXdbpc/ZplOp2yu3+/zx8IwOZb5GwkpFApsaSaTIed25+bzudn8KN9ut+B2u8l/KAtFUcxm/rJns1lSkoXL5YLVavWo+5Zfr1cYjUakJJNSqSSW4wsEk0gkSEkWfr/f9LQwOd4Uuq5Dq9UiJZk0m02xPJVKwfl8hkAgQEqySKfTYjkeLhYL6HQ6pCSLYrFoLU8mk8bnrlwug9frJeV3iMVisFwureVILpczLv/tdoPJZAKDweBtcA8+UY8RypFoNGq8r/k31Tvgj7Al/w3Q8S83yRuNBhmWDTqEck3TyLBs0CGUH49HiEQipCCLeDxuOIRyzGazMT6r4XCYlH8K7sKduJuPSf7X+aj8C5PkbvxOj7evAAAAAElFTkSuQmCC" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d111a5d7654b69cc2dac5d12663d1f20.jpg" xmlns="">05yB5IeZb2kqkFMhB94Zbjg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

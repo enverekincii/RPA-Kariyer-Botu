@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="_CI1hX7IjUKqkQxNGiz_xQ" Reference="7VZTF7brdUePJe1ah2G08w/ckUcUNcs8UGQJ6aW56ZN_w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="kariyer.net/is-ilani/dimes-gida-san-ve-tic-a-s-is-analisti-4414720" CVScreenId="92428180-142b-4ee7-976a-fb354b88ec5e" CvType="AnyWordGroup" DesignTimeRectangle="994, 394, 158, 25" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='date-text' parentid='__layout' tag='SPAN' visibleinnertext='*önce güncellendi' /&gt;" Guid="62973803-18be-4164-981c-114be16011f4" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*İş İlanı - *.*.*' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="92428180-142b-4ee7-976a-fb354b88ec5e" CvElementArea="1155, 394, 23, 23" CvType="Icon" DesignTimeRectangle="1157, 396, 20, 20" ElementType="Text" FullSelectorArgument="&lt;webctrl id='updateDate' tag='SPAN' /&gt;" Guid="bdba3305-1453-4cfb-a3a1-092437c7754a" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAHPSURBVEhL5ZTPq0FREMfff4+EUBILUshvIlJEIhaykLIQSvmdX1mwkO9rpside65er/cWr/epu5k5537OvTNzPvDLfMjAT/MPBLfbDYPBAIVCAaFQCPF4HPV6HYfDQS5V8lbQ7XbhdDrhdrtRLBZRLpf5iUajMJvNSCQSOJ1OcpsGQ0E+n+eX9/t9mWKOxyNSqRSvWSwWMv1EKWg0GnA4HNhutzKlI5fL8RdeLheZYnQCeqnFYsF4PJYpTKdTnM9nGUYwGEQmk5FhRiegzw6HwzLMeL1eLrhkMpnAZDJhv9/LlFZwv99hs9nQ6/Vew1+CatFsNmVYK6DWo5NsNpvX8BNqz9lsJsNMJBJBNpuVYa1gtVqxgDpEhcvlQqfTkWEmmUxy20o0AuoEElAxVbwTBAIBlEolGdYX2efzoVKpyDBjJKCDUecNh0OZ0gva7TYXjK4IiZGgVqvxLKj26ASE3+9X9jXNhqzPfD6H1WpVnp5QCna7Hex2O985RhNK0DVC61T//oFSQFCrejwe/l3UnqPRCNfrFcvlkuckFovxhVetVuVWDYYCgv5pq9XiwlN3PR4axnQ6jfV6LbfoeCt4hU5PV4LREBrxZcF3+fuCT1e3mebWJ3rEAAAAAElFTkSuQmCC" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="683a068090a7c641e55765df79a989e9.jpg" xmlns="">0kS5nnAFne0etKeBBT8_zvg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="TefyQR4BJEyrEPFyV_0JvQ" Reference="7VZTF7brdUePJe1ah2G08w/1oGczt4e3k-2rmhvI3MKYg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/search" CVScreenId="532a61f0-4da2-4dfa-a80a-aed2b9f566f4" CvElementArea="158, 65, 1590, 42" CvType="InputBox" DesignTimeRectangle="158, 66, 1589, 43" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='*LinkedIn*Google Chrome' role='pane' /&gt;&lt;ctrl name='Adres ve arama çubuğu' role='editable text' /&gt;" Guid="6ee77501-7aba-4730-bd1e-edb567764469" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='(4) rpa Bölgesindeki İş İlanları | LinkedIn - Google Chrome' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="105, 67, 43, 43" ElementType="Button" FuzzySelectorArgument="&lt;ctrl name='*rpa Bölgesindeki İş İlanları | LinkedIn - Google Chrome' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Yeniden Yükle' role='push button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Yeniden Yükle' /&gt;" Guid="c02d0bc1-e419-4af1-b22d-63e2af576f44" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0c55eb7e4adedbc2fe072746ba1f92d7.jpg" xmlns="">0FQMCAdWGjEiooBiPzxvinA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">KeyboardShortcut</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

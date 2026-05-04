@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="pONj2uQcVUWf54nAjXDiKQ" Reference="7VZTF7brdUePJe1ah2G08w/Np0a3HdAgkqFClSeUhF2yQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/view/4373762817" CVScreenId="62207b0a-8cc2-44bb-b4c9-778cea72fa55" CvTextArea="254, 190, 30, 15" CvTextArgument="RPA" CvType="Text" DesignTimeRectangle="255, 186, 547, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd aaname='Gezgin Bölmesi' cls='DirectUIHWND' /&gt;&lt;wnd ctrlid='1121' title='ShellView' /&gt;&lt;wnd aaname='Öğe Görünümü' cls='DirectUIHWND' /&gt;&lt;ctrl name='Öğe Görünümü' role='list' /&gt;&lt;ctrl automationid='0' /&gt;&lt;ctrl automationid='System.ItemNameDisplay' /&gt;" Guid="1edc843f-d66b-42db-a29f-8231ba36de13" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Farklı Kaydet' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="62207b0a-8cc2-44bb-b4c9-778cea72fa55" CvTextArea="254, 190, 664, 15" CvTextArgument="RPA 20.04.2026 08:40" CvType="Text" DesignTimeRectangle="227, 182, 1000, 31" ElementType="ListItem" FuzzySelectorArgument="&lt;wnd aaname='Gezgin Bölmesi' cls='DirectUIHWND' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd ctrlid='1121' title='ShellView' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' /&gt;&lt;wnd aaname='Öğe Görünümü' cls='DirectUIHWND' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;ctrl name='Öğe Görünümü' role='list' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl automationid='0' role='list item' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='RPA' /&gt;" Guid="648904b2-e9cb-487e-ad15-3e2b40a6d535" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="4e4ecf8025079da9eadc4f247579f833.jpg" xmlns="">03nctcCxSJkeMQEUlUZEkAQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "İş Analisti Nexum A.Ş. …",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "TCPzaoRpCUuou2fkNHY7ZQ",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/TCPzaoRpCUuou2fkNHY7ZQ",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/-fgqjdTsOU-DM0iDRmOBBw",
+  "Created": "2026-04-30T05:38:46.0543308Z",
+  "Updated": "2026-04-30T05:38:46.0543308Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

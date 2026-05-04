@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="JT_KYTwmW0CbdWQWhR2bVQ" Reference="7VZTF7brdUePJe1ah2G08w/Rf1qR75rGkWqFXISJf6tfA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/view/4398500692" CVScreenId="80dfb0ae-0918-45f1-8c0f-b893d26644e7" CvType="AnyWordGroup" DesignTimeRectangle="346, 369, 116, 23" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl isleaf='1' parentid='workspace' tag='A' /&gt;" Guid="77e78589-3879-4dfc-ab2a-a31f3b2cde70" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' idx='2' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="80dfb0ae-0918-45f1-8c0f-b893d26644e7" DesignTimeRectangle="285, 416, 241, 38" ElementType="Text" FuzzySelectorArgument="&lt;webctrl type='' parentid='workspace' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' tag='P' parentclass='ab80b194' /&gt;" Guid="eb4c658b-718f-49f3-a735-1f5419525c05" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0634a33a03aab1ec9149c8e9d42c865e.jpg" xmlns="">0XWDt2_sScE2pHH7l6GHptA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

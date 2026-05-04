@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="t7HJ2OBGhUW3VEUgQAUTeA" Reference="7VZTF7brdUePJe1ah2G08w/0RFDkotruUWyIVFEiCMYfA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/view/4396969821" CVScreenId="07c97b4b-4fda-4d45-b0f2-d530dd41fbef" CvType="AnyWordGroup" DesignTimeRectangle="285, 464, 929, 21" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;p' parentid='workspace' tag='P' /&gt;" Guid="14176f54-2757-4dab-a1f3-fcb38b9a1247" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' idx='2' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="813c47e29f7182a2fa5e94cb516d689f.jpg" xmlns="">0u5MSPp8tGU-3rpyRn3de0g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

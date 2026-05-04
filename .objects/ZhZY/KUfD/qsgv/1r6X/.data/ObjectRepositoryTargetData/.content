@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Xdu7RIHc90a8C2ECbDJFFw" Reference="7VZTF7brdUePJe1ah2G08w/1r6XVe-mLUm-eJhWV2I0Ww" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/view/4398500692" CVScreenId="4b967523-d4a3-4129-98ff-eaf133fe6bae" DesignTimeRectangle="285, 416, 241, 38" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='workspace' tag='P' parentclass='_715b2543' /&gt;" Guid="a34ba6e9-61f4-4f56-8022-c62772b0737c" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RPA Developer | Sanko Holding | LinkedIn' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="5c5c28d1f284a5e4bc239ff194cdcff9.jpg" xmlns="">0mbD-voUUcEibkCrcEibSrg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetAttributeGeneric</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

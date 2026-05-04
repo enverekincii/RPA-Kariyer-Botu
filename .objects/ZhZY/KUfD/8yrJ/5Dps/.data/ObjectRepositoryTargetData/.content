@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="AaIrAFTm10-CyOG-kBE0Cg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/search" CVScreenId="12f9ed40-fceb-4995-b258-f683919e7058" CvElementArea="155, 65, 1593, 42" CvType="InputBox" DesignTimeRectangle="205, 73, 1497, 31" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl role='pane' /&gt;&lt;ctrl name='Adres ve arama çubuğu' role='editable text' /&gt;" Guid="c18949f2-4635-41f2-92ee-840badf110dd" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='*' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="12f9ed40-fceb-4995-b258-f683919e7058" CvElementArea="155, 65, 1593, 42" CvType="InputBox" DesignTimeRectangle="165, 73, 31, 31" ElementType="Button" FuzzySelectorArgument="&lt;ctrl name='(4) rpa Bölgesindeki İş İlanları | LinkedIn - Google Chrome' matching:name='fuzzy' fuzzylevel:name='0.0' role='pane' /&gt;&lt;ctrl name='Site bilgilerini görüntüle' matching:name='fuzzy' fuzzylevel:name='0.0' role='menu button' automationid='' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Site bilgilerini görüntüle' /&gt;" Guid="595f53dc-297f-46af-aa44-c6159f375c0e" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="27b98c101cb4171af401c7f3e3cd8908.jpg" xmlns="">0HyeWUayRYEaL386r-K5OOw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

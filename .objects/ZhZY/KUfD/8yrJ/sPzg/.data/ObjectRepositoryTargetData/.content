@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="nWVjAelS7kOMSoWQZeY_Dg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/view/4396969821" CVScreenId="5800b5f5-c372-4f6f-b4cc-b18f7ca3da43" CvElementArea="693, 535, 112, 34" CvTextArea="725, 545, 48, 17" CvTextArgument="Kaydet" CvType="Button" DesignTimeRectangle="695, 537, 110, 33" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Kaydet' /&gt;" Guid="0657fbe5-1699-442f-b11c-858002c5b122" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Farklı Kaydet' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="5800b5f5-c372-4f6f-b4cc-b18f7ca3da43" CvElementArea="818, 535, 111, 34" CvTextArea="858, 542, 32, 20" CvTextArgument="İptal" CvType="Button" DesignTimeRectangle="820, 537, 110, 33" ElementType="Button" FuzzySelectorArgument="&lt;wnd ctrlid='2' title='İptal' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='İptal' /&gt;" Guid="1bdd5f0d-9ebb-4caa-8e26-1bfbe16b7f82" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="42fb11cc634d4ecc5ba45f7885775af7.jpg" xmlns="">0DvSct-xIJ0K5ZHdhkuvdwA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

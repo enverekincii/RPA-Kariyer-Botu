@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="O9TE4j2-zUy9ZhxV1g32Uw" Reference="7VZTF7brdUePJe1ah2G08w/XRhNYQ87BE6PTyP5CmC10g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/search" CVScreenId="a787dfd2-ebf0-460e-a307-b63f2478a2f4" CvElementArea="158, 65, 1549, 42" CvType="InputBox" DesignTimeRectangle="205, 73, 1452, 31" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl role='pane' /&gt;&lt;ctrl name='Adres ve arama çubuğu' role='editable text' /&gt;" Guid="32c90fb6-eceb-4e9b-947d-0e887b167fb7" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="a787dfd2-ebf0-460e-a307-b63f2478a2f4" CvElementArea="158, 65, 1549, 42" CvType="InputBox" DesignTimeRectangle="165, 73, 31, 31" ElementType="Button" FuzzySelectorArgument="&lt;ctrl name='rpa Bölgesindeki İş İlanları | LinkedIn - Yüksek bellek kullanım*' role='pane' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Site bilgilerini görüntüle' role='menu button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Site bilgilerini görüntüle' /&gt;" Guid="6d9b1796-9967-4b2c-9756-2e8542369b4b" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8ca68e3fda30e13c3aa03971711bf3f4.jpg" xmlns="">00hCx8pUbUkizaUX5Z2l0uA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

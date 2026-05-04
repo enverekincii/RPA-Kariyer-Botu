@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="8TF3bhyFTUG2kI8MBwkeOg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/search" CVScreenId="58ea4a69-7218-45a0-b2e7-ce78802a3da8" CvType="AnyWordGroup" DesignTimeRectangle="1044, 491, 87, 23" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl src='/preload/' tag='IFRAME' matching:src='fuzzy' fuzzylevel:src='0.0' /&gt;&lt;webctrl parentid='main' tag='SPAN' type='' class='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="43c1c08d-f93e-4ed9-b614-5653c79994f7" ScopeSelectorArgument="&lt;html app='chrome.exe' title='rpa Bölgesindeki İş İlanları | LinkedIn' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="58ea4a69-7218-45a0-b2e7-ce78802a3da8" CvTextArea="911, 492, 121, 22" CvTextArgument="Ankara, Türkiye" CvType="Text" DesignTimeRectangle="915, 491, 116, 23" ElementType="Text" FuzzySelectorArgument="&lt;webctrl src='/preload/' tag='IFRAME' matching:src='fuzzy' fuzzylevel:src='0.0' /&gt;&lt;webctrl aaname='Ankara, Türkiye' parentid='main' tag='SPAN' type='' class='tvm__text tvm__text--low-emphasis' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Ankara, Türkiye' /&gt;" Guid="75107255-90e7-4b90-b760-c23665c87933" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="7fd6e74f106f6cd61bc0197ea4ff5265.jpg" xmlns="">0NL9Fbg7hm0OUPCHJAMVI6Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

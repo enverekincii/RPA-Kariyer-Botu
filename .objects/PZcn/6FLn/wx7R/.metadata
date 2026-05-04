@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome İş İlanları - Güncel İş Fırsatları",
+  "Type": "Screen",
+  "Id": "wx7RzLtODkuNEnZBM9OkYQ",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/wx7RzLtODkuNEnZBM9OkYQ",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/6FLn6FwVoUSmRsvhiu-bYQ",
+  "Created": "2026-04-28T11:34:05.6882931Z",
+  "Updated": "2026-04-28T11:34:05.6882931Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

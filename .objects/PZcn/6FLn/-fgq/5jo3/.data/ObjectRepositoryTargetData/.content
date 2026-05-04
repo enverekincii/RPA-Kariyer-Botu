@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="6muXd5IhmkOse_Nm7m20Mg" Reference="7VZTF7brdUePJe1ah2G08w/5jo3YUJp10CcCBrOyHq2UQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="kariyer.net/is-ilani/nexum-a-s-is-analisti-4436818" CVScreenId="65796b65-164a-4364-b327-9eedc3b4fe1a" CvTextArea="266, 887, 147, 19" CvTextArgument="Daha Fazla Göster" CvType="Text" DesignTimeRectangle="269, 886, 143, 27" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='*Daha Fazla Göster*' class='kds-content' parentid='__layout' tag='SPAN' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' check:innerText='Daha Fazla Göster' /&gt;" Guid="3a770906-c266-404e-9d36-10a717017710" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*İş İlanı - *.*.*' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="65796b65-164a-4364-b327-9eedc3b4fe1a" CvElementArea="415, 886, 24, 23" CvTextArea="266, 887, 147, 19" CvTextArgument="Daha Fazla Göster" CvType="ArrowButton" DesignTimeRectangle="269, 886, 165, 27" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname='        Daha Fazla Göster           keyboard_arrow_down   ' parentid='__layout' tag='BUTTON' type='' class='kds-text-button kds-medium kds-color-primary kds-font-bold' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Daha Fazla Göster&amp;#xA;keyboard_arrow_down' /&gt;" Guid="5a255565-5802-470a-a6b8-e1e207b7d674" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="bd0bf65c11578795306852f763dc754a.jpg" xmlns="">0FxEPgxhoBkC2gByWuvRNYg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Chrome RPA Developer  MÖPES Teknoloji  Linked",
+  "Type": "Screen",
+  "Id": "0qQip_97gEaZcTvntgM3Eg",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/0qQip_97gEaZcTvntgM3Eg",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/KUfDyGhXbE63N0Fjst2l5A",
+  "Created": "2026-04-24T05:36:53.7829505Z",
+  "Updated": "2026-04-24T12:49:35.3210332Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

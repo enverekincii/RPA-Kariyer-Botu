@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Yeni Sekme",
+  "Type": "App",
+  "Id": "ZhZYaltzw0mT7E02H7gSjA",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/ZhZYaltzw0mT7E02H7gSjA",
+  "Created": "2026-04-03T11:14:05.3074287Z",
+  "Updated": "2026-04-03T11:14:05.3074287Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Aktif iş ayrıntılarına …(1)",
+  "Type": "Element",
+  "Id": "NQTBxwfnt0ii0UeiWNCPfg",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/NQTBxwfnt0ii0UeiWNCPfg",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/8yrJ1axMS0GniOyN-bRySQ",
+  "Created": "2026-04-08T07:41:37.0860349Z",
+  "Updated": "2026-04-08T07:41:37.0860349Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

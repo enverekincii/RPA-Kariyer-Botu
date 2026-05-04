@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="TLBzvgNWdkONV7JrkThIFA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/search" CVScreenId="cd21f604-d19f-468d-854d-4836c48dd02c" DesignTimeRectangle="159, 67, 1598, 43" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='(3) rpa Bölgesindeki İş İlanları | LinkedIn - Google Chrome' role='pane' /&gt;&lt;ctrl idx='2' role='grouping' /&gt;" Guid="5f927720-2640-4c14-8ae7-24ed9edb1b03" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='(3) rpa Bölgesindeki İş İlanları | LinkedIn - Google Chrome' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="142a4fbf50564285ef483802b6bc2d24.jpg" xmlns="">0fmDjN5ZNIkGcp3nEiLh2zQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

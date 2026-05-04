@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="IRwzOVWhg0qKct8L7_xndA" Reference="7VZTF7brdUePJe1ah2G08w/2w0P-kW0s0--wu_nzkL0Qg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="https://www.kariyer.net/is-ilanlari?kw=i%C5%9F%20analisti" ContentHash="quxAzYuMHUCgA98G59O_Mg" DesignTimeRectangle="542, -4447, 786, 9847" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='list-items-wrapper' parentid='__layout' tag='DIV' /&gt;" Guid="62a0e85b-82be-4d31-b316-545de7db5f4c" Reference="7VZTF7brdUePJe1ah2G08w/2w0P-kW0s0--wu_nzkL0Qg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='İş İlanları - Güncel İş Fırsatları' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e45f61040361e480d0787d610e13860c.jpg" xmlns="">0Y2oOsji7JkmC7GWWzGUVmw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">ForEachUiElement</x:String>
+    <p:InArgument x:TypeArguments="x:String" x:Key="ExtractDataSettings" xml:space="preserve">&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='CurrentElement'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataNextLink' /&gt;
+&lt;/Table&gt;</p:InArgument>
+    <TargetAnchorable x:Key="NextLinkTarget" BrowserURL="kariyer.net/is-ilanlari" CVScreenId="5b898a09-e7e4-4619-9088-cbccf6abe250" CvElementArea="954, 763, 40, 40" CvType="Button" DesignTimeRectangle="961, 770, 27, 27" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='                     navigate_next                   ' parentid='__layout' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='                     navigate_next                   ' parentid='__layout' tag='SPAN' type='' class='kariyer-icons text-primary t-7' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='navigate_next' /&gt;" Guid="7732db5e-26ef-499a-9983-c5cf15d11558" ScopeSelectorArgument="&lt;html app='chrome.exe' title='İş İlanları - Güncel İş Fırsatları' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset X="0" Y="0" />
+      </TargetAnchorable.PointOffset>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

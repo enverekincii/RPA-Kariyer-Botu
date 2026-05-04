@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Sosyal Medya Uzmanı SAR…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "7TTU1kH-Tkqlny9cApvVMQ",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/7TTU1kH-Tkqlny9cApvVMQ",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/-fgqjdTsOU-DM0iDRmOBBw",
+  "Created": "2026-04-28T12:59:32.1511641Z",
+  "Updated": "2026-04-30T07:31:28.4431639Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

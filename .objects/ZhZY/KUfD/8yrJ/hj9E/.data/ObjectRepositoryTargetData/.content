@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="FPkRy0YXfkW_zJaHZnsbfA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/search" CVScreenId="254375ec-e99f-4bb3-9ecd-86f041cbd7cc" CvElementArea="817, 923, 21, 29" CvTextArea="780, 927, 32, 20" CvTextArgument="İleri" CvType="ArrowButton" DesignTimeRectangle="772, 918, 73, 40" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl src='/preload/' tag='IFRAME' matching:src='fuzzy' fuzzylevel:src='0.0' /&gt;&lt;webctrl id='ember291' tag='BUTTON' type='button' class='artdeco-button artdeco-button--muted artdeco-button--icon-right artdeco-button--1 artdeco-button--tertiary ember-view jobs-search-pagination__button jobs-search-pagination__button--next' aaname='                           İleri ' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='İleri' /&gt;" Guid="a774bf72-70e4-4fa0-be45-bf5b87e04e5a" ScopeSelectorArgument="&lt;html app='chrome.exe' title='rpa Bölgesindeki İş İlanları | LinkedIn' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="254375ec-e99f-4bb3-9ecd-86f041cbd7cc" CvTextArea="626, 929, 16, 17" CvTextArgument="..." CvType="Text" DesignTimeRectangle="616, 918, 40, 40" ElementType="Button" FuzzySelectorArgument="&lt;webctrl src='/preload/' tag='IFRAME' matching:src='fuzzy' fuzzylevel:src='0.0' /&gt;&lt;webctrl aria-label='4. Sayfa' tag='BUTTON' type='button' class='jobs-search-pagination__indicator-button' aaname='               …             ' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='…' /&gt;" Guid="49622508-a303-4bdd-b4a3-b204b2c15b45" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="76600674a7471e73f3fe38dd63d89be5.jpg" xmlns="">0y_GQOydi40-WLhXBOZh2Nw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="aiMZuRY_hkyNuPux5I5nGw" Reference="7VZTF7brdUePJe1ah2G08w/Mgf5WZSPZUWWqoUco-KztA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="kariyer.net/is-ilanlari/is+analisti" CVScreenId="3e795731-2549-4652-a9d9-6f9fc5ffe284" CvElementArea="535, 865, 796, 99" CvType="InputBox" DesignTimeRectangle="542, 607, 786, 95" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Pagination' tag='NAV' /&gt;" Guid="8597cd6f-921f-4c53-b4bf-884249353413" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*İş İlanları*' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1d9cf5ed79e32543e0775c5ed2e2be34.jpg" xmlns="">0ZVKqH-Nfx0O67_Z8JT107Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

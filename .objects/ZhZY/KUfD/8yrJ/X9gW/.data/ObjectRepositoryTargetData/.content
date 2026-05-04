@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="p4f3wIGqfUuEIEWQiHsWkw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/view/4396969821" CVScreenId="bd8fa923-7bce-4bef-8309-a33326a23bd2" CvElementArea="1388, 876, 97, 51" CvTextArea="1410, 892, 53, 20" CvTextArgument="Kaydet" CvType="Button" DesignTimeRectangle="1387, 876, 97, 51" ElementType="Button" ElementVisibilityArgument="Interactive" Guid="9bae4d4f-554a-4ac1-b505-2fc45791bd51" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Robotik Otomasyon Mühendisi | Aselsan | LinkedIn' /&gt;" SearchSteps="CV, SemanticSelector" SemanticSelectorArgument="The button to save the current document or settings." TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="bd8fa923-7bce-4bef-8309-a33326a23bd2" CvElementArea="1488, 875, 91, 50" CvTextArea="1515, 890, 36, 22" CvTextArgument="İptal" CvType="Button" DesignTimeRectangle="1487, 875, 91, 50" ElementType="Button" Guid="381c9acc-c99d-4f68-b68e-3b5f5cf12d6a" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="eacf9ab4ea17eed1c86990d9251c53f3.jpg" xmlns="">0iiBoefQgB0Ow8SMJWntNAA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

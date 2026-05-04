@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="jRao5X5gD0ucjvrTWV-T5w" Reference="7VZTF7brdUePJe1ah2G08w/A4O-5xYjfUm1WWvVIoHT0g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/view/4401603412" DesignTimeRectangle="255, 256, 989, 341" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='workspace' tag='DIV' idx='11' /&gt;" Guid="8ba3cb90-18a0-4069-9947-0313bfbe2b52" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*LinkedIn' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="91112140925ac9ed22733c1008d024a2.jpg" xmlns="">0O275x4yRa02-QLqzHE8e1A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

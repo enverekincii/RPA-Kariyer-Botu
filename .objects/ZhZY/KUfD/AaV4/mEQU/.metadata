@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Senior RPA Developer",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "mEQUpbThbkS0d-OR3NUf_g",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/mEQUpbThbkS0d-OR3NUf_g",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/AaV4dCZMHUaaVJFQvMlMOA",
+  "Created": "2026-04-21T13:00:57.8021599Z",
+  "Updated": "2026-04-21T13:00:57.8021599Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

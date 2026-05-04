@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="YpeDC9ikZUWCFVnqCPHbNg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/view/4384785897" CVScreenId="8c860c0d-8e1b-4a66-9545-6d3656b8bc96" CvType="AnyWordGroup" DesignTimeRectangle="285, 351, 479, 38" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;p' parentid='workspace' tag='P' /&gt;" Guid="71b4fbf6-7cbd-49e9-9c51-d6833d1468f1" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Elektronik Harp Proje Mühendisi | Aselsan | LinkedIn' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="285, 286, 929, 281" FuzzySelectorArgument="&lt;webctrl type='' parentid='workspace' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' tag='DIV' class='f49bfc4a d903a876 _7344ed65 fb5efaaf _0e263f0c _5f176443 _848f04a8 eeb125cb ae3a6c27 ff87d623 _99f53f5e' matching:class='fuzzy' fuzzylevel:class='0.0' aaname='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="6b1e13c9-06d7-4032-9e12-13acc613c576" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f857fc532da1499c76075754da92e132.jpg" xmlns="">0suRhLiyFq0GrgMhCjDnl8w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

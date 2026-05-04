@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Sponsorlu İlan G Saha M…",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "2w0P-kW0s0--wu_nzkL0Qg",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/2w0P-kW0s0--wu_nzkL0Qg",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/wx7RzLtODkuNEnZBM9OkYQ",
+  "Created": "2026-04-28T12:37:17.2086255Z",
+  "Updated": "2026-04-30T06:07:22.9750211Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

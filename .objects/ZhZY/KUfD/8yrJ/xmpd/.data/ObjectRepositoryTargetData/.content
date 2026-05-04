@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="j-Q527ei2EinjcTAz6EN4g" Reference="7VZTF7brdUePJe1ah2G08w/xmpdseQZNEu7GK3W1FQJlg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/view/4396969821" CVScreenId="10d69304-e6a0-4ad8-bdfe-a02763306cd7" CvType="AnyWordGroup" DesignTimeRectangle="285, 464, 929, 21" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;p' parentid='workspace' tag='P' /&gt;" Guid="3a11357e-93bf-4555-84bf-334cfed00f0a" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="10d69304-e6a0-4ad8-bdfe-a02763306cd7" CvElementArea="283, 590, 111, 44" CvTextArea="299, 602, 56, 22" CvTextArgument="Başvur" CvType="Button" DesignTimeRectangle="285, 592, 108, 40" FuzzySelectorArgument="&lt;webctrl type='' parentid='workspace' tag='SPAN' class='_5533d111 e04ae989 _4412ba8a ad9f6b61 a29f4e93 f6edcf91 _9baf9b28 b0b0d0d7 cb7c83a1 e157b95b _556907a7 _5c0fcc07 _8597c83f _283456a5 d161bad8 _5ada1b1e a4d299b8 _813abb03 ed32be14 _4d9b64d8 _6e78ac4c _2a539b52' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Başvur' /&gt;" Guid="0ea3dcce-c396-40cd-87ed-7b3e1d3b9da5" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e898d70e79ad23ea8d4645ba6d8c6ee7.jpg" xmlns="">0WFdFCXiPaEWti-XbpCVc_w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

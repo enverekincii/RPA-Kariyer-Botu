@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="OH2V3KM_n0KBju7lWF1QGg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/search" CVScreenId="01a817ba-2617-47d0-9493-23c69c3660b6" CvTextArea="914, 446, 423, 28" CvTextArgument="Robotik Otomasyon Mühendisi" CvType="Text" DesignTimeRectangle="915, 441, 422, 40" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl src='/preload/' tag='IFRAME' /&gt;&lt;webctrl id='ember1611' tag='A' /&gt;" Guid="9b9ffef0-88bd-41af-ac0c-f73faedabf0a" ScopeSelectorArgument="&lt;html app='chrome.exe' title='(1) rpa Bölgesindeki İş İlanları | LinkedIn' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="33faf7aa34c63df92d649ac050e6c061.jpg" xmlns="">02Camiu1RMkK2fK5-1Vq6Mw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

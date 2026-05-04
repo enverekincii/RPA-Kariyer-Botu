@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="SHPwOVbRZkqIoI3DEInojg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/search" CVScreenId="f8a5b7c4-9c0a-445c-a947-20a56cf56ab1" CvElementArea="154, 65, 1595, 42" CvType="InputBox" DesignTimeRectangle="205, 73, 1497, 31" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='(2) rpa Bölgesindeki İş İlanları | LinkedIn - Google Chrome' role='pane' /&gt;&lt;ctrl name='Adres ve arama çubuğu' role='editable text' /&gt;" Guid="0f3ed9f5-9277-4461-9aee-4faa9ddd4594" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='(2) rpa Bölgesindeki İş İlanları | LinkedIn - Google Chrome' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d30bb49772c613711c5f4264e48f9c2c.jpg" xmlns="">0KAx29I2BsUSCIphZIvsoYA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

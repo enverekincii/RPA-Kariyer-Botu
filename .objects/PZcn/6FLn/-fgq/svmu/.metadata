@@ -1,0 +1,14 @@
+﻿{
+  "Name": "RPA",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "svmuVYujcUaTTcfh37luQA",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/svmuVYujcUaTTcfh37luQA",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/-fgqjdTsOU-DM0iDRmOBBw",
+  "Created": "2026-04-30T08:14:13.1881621Z",
+  "Updated": "2026-04-30T08:14:13.1881621Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

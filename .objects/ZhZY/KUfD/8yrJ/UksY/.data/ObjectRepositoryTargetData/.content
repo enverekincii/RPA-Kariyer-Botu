@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="3zTXBGJanEWtxCpGtHkWCA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/view/4396969821" CVScreenId="d7f9f65f-1f49-4c0b-9cd5-a80558b576b1" CvElementArea="154, 56, 1578, 42" CvType="InputBox" DesignTimeRectangle="206, 63, 1481, 31" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Robotik Otomasyon Mühendisi | Aselsan | LinkedIn - Yüksek bellek*' role='pane' /&gt;&lt;ctrl name='Adres ve arama çubuğu' role='editable text' /&gt;" Guid="5bc2e28b-2633-4900-8838-10faf7f95565" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='Robotik Otomasyon Mühendisi | Aselsan | LinkedIn - Google Chrome' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1e02019329ef5e6530df9689af0ecb32.jpg" xmlns="">0VkjGzA0Va0ivVZ3Fu3FRMQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">KeyboardShortcut</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

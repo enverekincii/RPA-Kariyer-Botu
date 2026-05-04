@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="lg2cI9KvP02y7SZXJ0r6_A" Reference="7VZTF7brdUePJe1ah2G08w/GkFNrZC1fUWPgejVyPSceQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="kariyer.net/is-ilanlari" CVScreenId="633309e7-b2d6-4f0a-8c43-b70da49bf013" DesignTimeRectangle="249, 265, 500, 42" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='search-top' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='search-top' tag='INPUT' type='text' class='' placeholder='Pozisyon veya şirket ara' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="dbe00055-ad37-4771-87d0-2140e6c03ae2" ScopeSelectorArgument="&lt;html app='chrome.exe' title='İş İlanları - Güncel İş Fırsatları' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="6968c059-73e9-493e-983f-9fa0a0a1f627" DesignTimeRectangle="451, 160, 123, 85" FuzzySelectorArgument="&lt;webctrl class='kl-header-logo-and-link-list-container' parentid='navbar-container' tag='DIV' type='' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="90ce7b71-855a-4af8-8bf1-bff9919d0843" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b18278650b5f02734397f3725761558c.jpg" xmlns="">0sslJLKwFcUa3KF-TVM2VFw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

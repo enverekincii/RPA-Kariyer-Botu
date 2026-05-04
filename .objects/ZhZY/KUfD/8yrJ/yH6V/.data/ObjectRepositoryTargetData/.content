@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="lJTC8Cc2OECYaSvkg8yQ6A" Reference="7VZTF7brdUePJe1ah2G08w/yH6V4orM-UO98fzebWYrOQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/search" CVScreenId="42cda6b0-af65-48f2-9a7a-8180fdc19864" DesignTimeRectangle="915, 446, 602, 80" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='A' class='ember-view' href='/jobs/view/*' parentclass='t-24 t-bold inline' /&gt;" Guid="496a7227-3268-45da-9a55-4040212161f4" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*Bölgesindeki İş İlanları | LinkedIn' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="b6b57e0b46248b2ab7ea1f425b534841.jpg" xmlns="">0Jtt0014C2U-hoLL_ytzG-A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

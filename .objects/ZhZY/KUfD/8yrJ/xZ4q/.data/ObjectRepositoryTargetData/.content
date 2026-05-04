@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="3G16gHtXqUWtRmQfKUzo0A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/search" CVScreenId="dd08ebf3-d90c-4f62-9173-c44e3d0dc56d" CvTextArea="903, 438, 250, 33" CvTextArgument="Training Specialist" CvType="Text" DesignTimeRectangle="907, 432, 245, 40" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl src='/preload/' tag='IFRAME' /&gt;&lt;webctrl id='ember2228' tag='A' /&gt;" Guid="a3df5086-aed4-4bd6-97b3-d1557fbf3efe" ScopeSelectorArgument="&lt;html app='chrome.exe' title='rpa Bölgesindeki İş İlanları | LinkedIn' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="c6a868c87f3aaf7090e04017599875c1.jpg" xmlns="">0qhrv-8mbkEKP1lmPS-ykIA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="g53ujwehOU60t--b4lu-Hg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="gemini.google.com/app/08cb01645008c74c" CVScreenId="a8a835dd-246d-47f7-b7e3-31edb80106ad" CvTextArea="284, 420, 205, 33" CvTextArgument="RPA Developer" CvType="Text" DesignTimeRectangle="285, 416, 241, 38" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;p' parentid='workspace' tag='P' /&gt;" Guid="6e4c2124-4fd6-422d-bb7e-9fee8f1c4401" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RPA Developer | Sanko Holding | LinkedIn' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="285, 351, 929, 281" FuzzySelectorArgument="&lt;webctrl type='' parentid='workspace' tag='DIV' class='e66ef7c6 _9eda3820 _92cae269 _24187841 a2f31889 _78ab3a67 _1c25572b' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Sanko Holding&amp;#xA;&amp;#xA;RPA Developer &amp;#xA;&amp;#xA;Gaziantep, Türkiye · 1 hafta önce  · 100’den fazla başvuru&amp;#xA;&amp;#xA;İşe alımı yapan tarafından tanıtılıyor · Şirketin inceleme süresi genellikle 1 hafta&amp;#xA;&amp;#xA;İş yerinde&amp;#xA;Tam Zamanlı&amp;#xA;Devam et' /&gt;" Guid="9047740b-ac59-476f-92ff-3c0a870be569" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="cf7eb0654eb52fa6ce7957524a46aaee.jpg" xmlns="">0zxRywvjmNEqRrmZvuAp2Ow</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

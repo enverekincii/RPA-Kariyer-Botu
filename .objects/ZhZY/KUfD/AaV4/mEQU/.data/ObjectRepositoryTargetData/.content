@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="FB5JyWPvWkS7HdiERFB6Mg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/collections/recommended" CVScreenId="f4b42f79-a257-4384-837d-7fa6fecaf645" CvTextArea="347, 456, 201, 23" CvTextArgument="CurrentElement_Label" CvType="Text" DesignTimeRectangle="349, 452, 198, 27" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='STRONG' /&gt;" Guid="5697fd64-ddd9-42e5-bcd9-e8eed1da75cc" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Sizin için seçilen en önemli iş ilanları | LinkedIn' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="255, 441, 610, 165" FuzzySelectorArgument="&lt;webctrl type='' parentid='ember110' tag='DIV' class='display-flex job-card-container relative job-card-list&amp;#xA;        job-card-container--clickable&amp;#xA;        &amp;#xA;        job-card-list--underline-title-on-hover  jobs-search-two-pane__job-card-container--viewport-tracking-0' aaname='                    ' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Senior RPA Developer&amp;#xA;Senior RPA Developer&amp;#xA;GİB Teknoloji&amp;#xA;Ankara, Türkiye (İş yerinde)&amp;#xA;2 eski şirket çalışanı burada çalışıyor&amp;#xA;2 TÜBİTAK BİLGEM eski şirket çalışanı burada çalışıyor&amp;#xA;Görüntülenen' /&gt;" Guid="b66a404a-d802-449a-935a-0c74c2f78c62" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2a7b28d85acd2dcf5d300cec208efb3d.jpg" xmlns="">0wiVuDar9QkOrMxpOBlzgdQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="36RHCU_rZkavljJmzrKnWA" Reference="7VZTF7brdUePJe1ah2G08w/wx7RzLtODkuNEnZBM9OkYQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-9, -9, 1938, 1158" BrowserType="Chrome" ContentHash="2YWDoGzEZk2CbpEC88-ZkQ" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAABJlBMVEWDFrSCFLOSMr3u3/X9+/78+f3s2/OQL7ySM73x5Pb////u4PWRMLyBErOBE7ODFbSTM72jUceiUcefS8WJIbeZQMHkzO/7+P369vzy5vedR8SCE7OTNL7gxez9+v7AitmGHLaQLryNKLrZt+j+/f7ImN6IH7eCFbSXO8DPpOL//v/Qp+OLJbnx5ffTrOT8+v3YtuePLbv9/P7fw+yUNb7mz/CtZc6AELLaueiRL7zVsOaNKbrz6Pjbu+nPpuKKJLiaQcLTreXJmt+PLruPLLvauunCjdqGG7XfxOz79/y7f9aEGLXv4fWYPsHkze/48/u1dNKEF7SOKrrhx+327fn06/mMKLrjy+717fn27vreweuMJ7mDF7SRML2YPcGYPcCSMb2EGLRZeSeLAAABEUlEQVQ4T2NgAANGJmYWVhY2dkYIFxMwcnBycXFx8wwbBYy8vLy8fPw4FTAKCAoJCQqLoKmAK+ATFROXkBCXlJLGroBXRpaLi4tLTl4BVR6mQFFJGSSvoqqmjlUBs4amFkiBtg6GbyAKdPX0QfIGhhjyUAUqRiB5YxM+dGmYAjAwFcUij6RA38wcXRIEkEywsMR0AUyBFtgPVtZYVEAU2NiqgJTZ2WOqgIaDgyPICBUnjHCChaSziyvYoW7uuGKT18QDpMLTyxs9NgVACnx4GPl8/UAq/AMCURWoBwWHhIYYh6kz8EmFR4SGRkZFozkjJjYuPo49BmSYS1x8fFxCIqo8AwOjNKM0xHfq0oww5lABAFAaIerk9ygfAAAAAElFTkSuQmCC" Reference="7VZTF7brdUePJe1ah2G08w/wx7RzLtODkuNEnZBM9OkYQ" Selector="&lt;html app='chrome.exe' title='İş İlanları - Güncel İş Fırsatları' /&gt;" Url="https://www.kariyer.net/is-ilanlari" Version="V2">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="419ead413ca905e6c855db862a1c2191.jpg" xmlns="">0KckWaDASgU-GIAEHW1E4qw</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

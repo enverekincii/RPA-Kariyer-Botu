@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="2HZM1luSuUePr9vUljo0Cw" Reference="7VZTF7brdUePJe1ah2G08w/spnLKeNGGEKh7v_pfI3VhQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/view/4397787085" CVScreenId="65c89695-9ce9-4d50-82aa-3d1dcb054727" CvTextArea="293, 1072, 80, 18" CvTextArgument="daha fazla" CvType="Text" DesignTimeRectangle="290, 1071, 83, 23" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname=' daha fazla' parentid='workspace' tag='SPAN' /&gt;" Guid="805ddadd-839d-44c7-a4c0-8c4bd2e5c606" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="65c89695-9ce9-4d50-82aa-3d1dcb054727" CvTextArea="275, 898, 185, 31" CvTextArgument="İş ilanı hakkında" CvType="Text" DesignTimeRectangle="278, 898, 182, 31" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='workspace' tag='H2' type='' class='_3f5c8efb _994ab483 _09198c16 _22adb760 cbc97099 _17a1a6b1 e157b95b _7cdc4fe4 b97c5927 _487db263 d7a4bf4c' aaname='İş ilanı hakkında' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='İş ilanı hakkında' /&gt;" Guid="ecae7f9c-87b1-4e8a-b91f-b4ae5354a84d" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d7c3914eba6ab2754a4bb268c049dec9.jpg" xmlns="">0Cgzb7LFa_0ebc-JinW8-3g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

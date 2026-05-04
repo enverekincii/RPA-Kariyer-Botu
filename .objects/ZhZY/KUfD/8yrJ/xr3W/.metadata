@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Dosya adı",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "xr3WjB7ZMU-iM133e-K1IA",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/xr3WjB7ZMU-iM133e-K1IA",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/8yrJ1axMS0GniOyN-bRySQ",
+  "Created": "2026-04-09T05:53:35.9393583Z",
+  "Updated": "2026-04-24T11:42:05.5741196Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

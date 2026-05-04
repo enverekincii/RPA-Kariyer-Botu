@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="XrsefWV-1EmvN9bcW4pB9w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="kariyer.net/is-ilani/nexum-a-s-is-analisti-4436818" CVScreenId="31b9a974-cf41-44ca-816c-5c945ea48e60" CvTextArea="255, 337, 72, 18" CvTextArgument="KariyerNet" CvType="Text" DesignTimeRectangle="255, 334, 294, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd aaname='Gezgin Bölmesi' cls='DirectUIHWND' /&gt;&lt;wnd ctrlid='1121' title='ShellView' /&gt;&lt;wnd aaname='Öğe Görünümü' cls='DirectUIHWND' /&gt;&lt;ctrl name='Öğe Görünümü' role='list' /&gt;&lt;ctrl automationid='4' /&gt;&lt;ctrl automationid='System.ItemNameDisplay' /&gt;" Guid="74ed550d-1bbc-4b02-8d64-f0b7b76957bb" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Farklı Kaydet' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="31b9a974-cf41-44ca-816c-5c945ea48e60" CvTextArea="255, 337, 572, 18" CvTextArgument="KariyerNet 30.04.2026 11:05 Dosya klasörü" CvType="Text" DesignTimeRectangle="227, 330, 747, 31" ElementType="ListItem" FuzzySelectorArgument="&lt;wnd aaname='Gezgin Bölmesi' cls='DirectUIHWND' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd ctrlid='1121' title='ShellView' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' /&gt;&lt;wnd aaname='Öğe Görünümü' cls='DirectUIHWND' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;ctrl name='Öğe Görünümü' role='list' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl automationid='4' role='list item' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='KariyerNet' /&gt;" Guid="0cff1722-35b9-4d2b-8238-fd8771d960b4" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9ee03855ab08350664cd2ce5c0008826.jpg" xmlns="">0gR49NkhjskK4wyniU_YQcg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="hrtibgKPUEy6cggzU2Gfsw" Reference="7VZTF7brdUePJe1ah2G08w/w1oYVnd1z0KBWdfcWOreLA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/view/4382766300" CVScreenId="c718405b-44fb-47a0-beb2-e15b60ee3d23" DesignTimeRectangle="205, 73, 1497, 31" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='*' role='pane' /&gt;&lt;ctrl name='Adres ve arama çubuğu' role='editable text' /&gt;" Guid="53991506-e8ba-49e2-baa8-13599e4092f2" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="c718405b-44fb-47a0-beb2-e15b60ee3d23" CvElementArea="151, 65, 1597, 41" CvType="InputBox" DesignTimeRectangle="165, 73, 31, 31" ElementType="Button" FuzzySelectorArgument="&lt;ctrl name='RPA BUSİNESS DEVELOPER | Aile Holding | LinkedIn - Google Chrome' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Site bilgilerini görüntüle' role='menu button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Site bilgilerini görüntüle' /&gt;" Guid="fb7b8249-3374-4e5d-8503-eb1b18b26c42" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e2719f05e5e0e5623b633b2fdbeb7028.jpg" xmlns="">0ZwGI_zjGV0ixYDec_KdesQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

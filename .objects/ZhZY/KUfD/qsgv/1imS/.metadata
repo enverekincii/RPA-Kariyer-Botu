@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Sanko HoldingRPA Develo…",
+  "Type": "Element",
+  "Id": "1imSoWpze0K2v4b2DHjZkg",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/1imSoWpze0K2v4b2DHjZkg",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/qsgviUDHg0m-d9ou7tDDXA",
+  "Created": "2026-04-22T10:15:45.1069651Z",
+  "Updated": "2026-04-22T10:15:45.1069651Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

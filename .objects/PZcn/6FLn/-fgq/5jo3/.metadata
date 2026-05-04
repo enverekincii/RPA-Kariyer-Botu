@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Daha Fazla Göster",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "5jo3YUJp10CcCBrOyHq2UQ",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/5jo3YUJp10CcCBrOyHq2UQ",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/-fgqjdTsOU-DM0iDRmOBBw",
+  "Created": "2026-04-30T08:07:56.3710569Z",
+  "Updated": "2026-04-30T08:07:56.3710569Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

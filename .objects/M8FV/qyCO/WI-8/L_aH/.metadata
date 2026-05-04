@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Farklı Kaydet",
+  "Type": "Element",
+  "Id": "L_aH4PjpH0KwA4Buct5fPA",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/L_aH4PjpH0KwA4Buct5fPA",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/WI-8pE8KXku-N-415eXN3A",
+  "Created": "2026-04-30T08:10:19.5714765Z",
+  "Updated": "2026-04-30T08:10:19.5714765Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

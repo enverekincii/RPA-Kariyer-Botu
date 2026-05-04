@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="fG_u1uOln0WyEeFPIJohOQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/view/4396969821" CVScreenId="6994d283-1e59-4d56-af8a-39860505fd78" CvType="AnyWordGroup" DesignTimeRectangle="285, 464, 929, 21" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;p' parentid='workspace' tag='P' /&gt;" Guid="9328eaae-51e5-4175-8ea3-918cc604eed8" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Robotik Otomasyon Mühendisi | Aselsan | LinkedIn' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="6994d283-1e59-4d56-af8a-39860505fd78" DesignTimeRectangle="285, 416, 461, 38" ElementType="Text" FuzzySelectorArgument="&lt;webctrl type='' parentid='workspace' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' tag='P' class='c8518d59 ced1658e _5d9004b6 _2f4a5644 _4e1212a4 _360a24cc cc1e0ca4 _4d39f135 ec36e444 _673b7fe7' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Robotik Otomasyon Mühendisi' /&gt;" Guid="fec2483d-d5a3-4860-9756-848a36593977" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6a3a1300569d84ca37cdf5a9e8466176.jpg" xmlns="">024thbmkLDE6kcsu9KAkP_g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

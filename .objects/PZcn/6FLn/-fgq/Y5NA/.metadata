@@ -1,0 +1,14 @@
+﻿{
+  "Name": "&Kaydet",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "Y5NACWwHL0m8BvsAAZjZUw",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/Y5NACWwHL0m8BvsAAZjZUw",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/-fgqjdTsOU-DM0iDRmOBBw",
+  "Created": "2026-04-30T08:15:03.0112215Z",
+  "Updated": "2026-04-30T08:15:03.0112215Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "İş Ara",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "49EsBOUHGU-SxT9Y1WvctQ",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/49EsBOUHGU-SxT9Y1WvctQ",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/wx7RzLtODkuNEnZBM9OkYQ",
+  "Created": "2026-04-29T12:41:43.0275488Z",
+  "Updated": "2026-04-29T12:41:43.0275488Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

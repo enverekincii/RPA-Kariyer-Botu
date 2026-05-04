@@ -1,0 +1,14 @@
+﻿{
+  "Name": "AselsanElektronik Harp …",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "GigJRqLgG0yNwMCstIjCTQ",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/GigJRqLgG0yNwMCstIjCTQ",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/qsgviUDHg0m-d9ou7tDDXA",
+  "Created": "2026-04-15T13:26:52.6898844Z",
+  "Updated": "2026-04-15T13:26:52.6898844Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

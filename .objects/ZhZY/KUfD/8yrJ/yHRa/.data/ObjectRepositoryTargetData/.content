@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="eoZvHrR_wU-LoGVuiqZK1w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/search" CVScreenId="d5e8c0f6-f34b-4fd7-9a2a-14b4e0559f9e" CvTextArea="442, 930, 10, 16" CvTextArgument="1" CvType="Text" DesignTimeRectangle="428, 918, 40, 40" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl src='/preload/' tag='IFRAME' /&gt;&lt;webctrl aria-label='1. Sayfa' tag='BUTTON' type='button' /&gt;" Guid="0194c8ab-1e44-46e2-b058-92c51a61834a" ScopeSelectorArgument="&lt;html app='chrome.exe' title='(4) rpa Bölgesindeki İş İlanları | LinkedIn' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="d5e8c0f6-f34b-4fd7-9a2a-14b4e0559f9e" CvTextArea="304, 930, 36, 17" CvTextArgument="Geri" CvType="Text" DesignTimeRectangle="307, 926, 33, 25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl src='/preload/' tag='IFRAME' matching:src='fuzzy' fuzzylevel:src='0.0' /&gt;&lt;webctrl parentid='ember1888' tag='SPAN' type='' class='artdeco-button__text' aaname='     Geri ' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Geri' /&gt;" Guid="ccb85aaf-613b-4988-abfe-219d082fe656" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8cd5a9c5dc5f9417090fbe6dc5d7954c.jpg" xmlns="">0MNHf5Kf3hUu0tLkWInhL4Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

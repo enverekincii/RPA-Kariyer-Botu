@@ -1,0 +1,6 @@
+{
+  "Name": "RPA Kariyer Botu",
+  "ProjectType": "Process",
+  "Description": "İş ilanlarını bulan listeleyen açıklayan excele döken kariyer botu. ",
+  "MainFile": "Main.xaml"
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="5GFbska3B0mW8xkiQ23dWA" Reference="7VZTF7brdUePJe1ah2G08w/8JnEGccq0Ue5Pld5Pi8q2w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/view/4382766300" CVScreenId="4ad8d664-fb8e-4df1-890b-e4d4e1c0dd72" CvTextArea="301, 831, 81, 18" CvTextArgument="daha fazla" CvType="Text" DesignTimeRectangle="298, 690, 83, 23" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname=' daha fazla' parentid='workspace' tag='SPAN' /&gt;" Guid="3ab30563-abae-41f9-9e32-3107fc871442" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' idx='2' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="713694f1-0843-45fd-bcee-e5b622d4ea72" CvTextArea="284, 666, 188, 18" CvTextArgument="Görev ve Sorumluluklar" CvType="Text" DesignTimeRectangle="285, 664, 186, 23" ElementType="Text" FuzzySelectorArgument="&lt;webctrl type='' isleaf='1' tag='STRONG' class='' aaname='Görev ve Sorumluluklar' matching:isleaf='fuzzy' fuzzylevel:isleaf='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Görev ve Sorumluluklar' /&gt;" Guid="7655f110-e3e1-4749-b738-83db0eb16627" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b12361066776b66a5cf749d443393f84.jpg" xmlns="">0_J7BYVLzEUyum3p4F7zipg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

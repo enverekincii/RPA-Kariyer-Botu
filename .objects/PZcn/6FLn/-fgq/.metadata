@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Chrome geoseq yazılım ve mühendislik aş Saha",
+  "Type": "Screen",
+  "Id": "-fgqjdTsOU-DM0iDRmOBBw",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/-fgqjdTsOU-DM0iDRmOBBw",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/6FLn6FwVoUSmRsvhiu-bYQ",
+  "Created": "2026-04-28T12:47:58.8838884Z",
+  "Updated": "2026-04-30T07:31:49.4436632Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

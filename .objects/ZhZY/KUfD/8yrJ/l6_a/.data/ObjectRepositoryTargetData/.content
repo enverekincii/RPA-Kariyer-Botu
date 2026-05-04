@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="e3KrroamY0uEFK8pQoJYww" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/view/4398500692" CVScreenId="a09d96be-5d32-4689-b61a-1efcd57fcf40" CvElementArea="353, 16, 295, 43" CvType="Button" DesignTimeRectangle="342, 9, 321, 52" ElementType="TabPage" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='RPA Developer | Sanko Holding | LinkedIn - Google Chrome' role='pane' /&gt;&lt;ctrl role='page tab' idx='2' /&gt;" Guid="67f77746-96ef-40bb-8f44-c75a36ca78c5" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='RPA Developer | Sanko Holding | LinkedIn - Google Chrome' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="a09d96be-5d32-4689-b61a-1efcd57fcf40" CvElementArea="12, 13, 344, 46" CvType="Button" DesignTimeRectangle="44, 9, 320, 52" ElementType="TabPage" FuzzySelectorArgument="[string.Format(&quot;&lt;ctrl name='RPA Developer | Sanko Holding | LinkedIn - Google Chrome' matching:name='fuzzy' fuzzylevel:name='0.0' role='pane' /&gt;&lt;ctrl name='*{0}*' matching:name='fuzzy' fuzzylevel:name='0.0' role='page tab' automationid='' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' /&gt;&quot;, meslekSecimi)]" Guid="6133c6ba-f74a-43f0-8754-a6c7188cc1fb" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="856362f671da39f11149728ddce666af.jpg" xmlns="">0tyqcfBHVbECqn9daw2fdew</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData Name="meslekSecimi" />
+    </scg:List>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

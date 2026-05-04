@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="nLqYL5nWOUOF0lGYbFpfTQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/view/4401603412" DesignTimeRectangle="255, 256, 989, 341" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='workspace' tag='DIV' idx='11' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='workspace' tag='DIV' type='' class='_2174b9ce d29860ac d50bd776 _44ee781e _4b22b9a6 _1c10b4a4 c6f61933 _7cfb2c14 _73e2f37c b8e14dbd fc7a5360' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="1cb86099-783a-4a3a-a858-96b7410e57d1" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*LinkedIn' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="91112140925ac9ed22733c1008d024a2.jpg" xmlns="">0ZffmXx1lO0q6O9DlPzwzCQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,16 @@
+﻿{
+  "Name": "2.Sekmedeki İşlemler",
+  "Type": "Screen",
+  "Id": "moq2mMXpn0e56b_ARMHgZw",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/moq2mMXpn0e56b_ARMHgZw",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/KUfDyGhXbE63N0Fjst2l5A",
+  "Created": "2026-04-22T12:17:24.5560505Z",
+  "Updated": "2026-04-29T07:33:51.2210508Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

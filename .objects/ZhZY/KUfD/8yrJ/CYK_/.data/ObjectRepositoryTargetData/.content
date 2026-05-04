@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="UNcLk2ekqEGjHOTxbmP1gg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="gemini.google.com/app/f22a885abb9e04aa" CVScreenId="b5d4438d-1fa3-4df3-bd85-462e5eb6d8c8" CvTextArea="270, 484, 417, 23" CvTextArgument="LinkedIn: Oturum Açın veya Üye Olun" CvType="Text" DesignTimeRectangle="272, 476, 415, 39" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='H3' /&gt;" Guid="db938772-075f-47c0-b362-81a49f90ca6e" ScopeSelectorArgument="&lt;html app='chrome.exe' title='linkedin - Google&amp;apos;da Ara' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b5d4438d-1fa3-4df3-bd85-462e5eb6d8c8" CvTextArea="319, 430, 70, 18" CvTextArgument="LinkedIn" CvType="Text" DesignTimeRectangle="322, 429, 140, 25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='VuuXrf' parentid='rso' tag='SPAN' type='' aaname='LinkedIn' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='LinkedIn' /&gt;" Guid="96971450-9a4a-49b2-97f9-c7943ba98bf9" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="12dd6d4165620a6883b8bde0191dfd29.jpg" xmlns="">0-obQcZiI1kWISkWAGelNSQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

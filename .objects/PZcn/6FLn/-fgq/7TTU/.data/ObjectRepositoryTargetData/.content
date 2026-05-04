@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ZaiRG5TVBEqd5m2BNRPeJw" Reference="7VZTF7brdUePJe1ah2G08w/7TTU1kH-Tkqlny9cApvVMQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="kariyer.net/is-ilani/nexum-a-s-is-analisti-4436818" DesignTimeRectangle="269, 326, 207, 63" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='H1' class='title mb-0' parentclass='mr-3' parentid='__layout' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='H1' type='' class='title mb-0' aaname=' ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="fa59d13c-ebca-4af7-ba29-e907576799b1" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*İş İlanı - *.*.*' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="269, 326, 908, 63" FuzzySelectorArgument="&lt;webctrl class='headline-top' parentid='__layout' tag='DIV' type='' aaname=' ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="68087791-e055-4cb5-adc9-566d24a349d5" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="72081b57c65caec9458172cec74a336f.jpg" xmlns="">0oheH1HZCm0y0wsoUvt71Kg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

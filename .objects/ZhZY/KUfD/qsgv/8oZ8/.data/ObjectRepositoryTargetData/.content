@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="qDwN9WsD2E6AQCaZT_sGTw" Reference="7VZTF7brdUePJe1ah2G08w/8oZ8FYESc026bbL0xexj7A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/view/4398500692" CVScreenId="61587d1d-bbf2-4317-b983-1660c49ffc46" DesignTimeRectangle="285, 416, 484, 38" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;p' parentid='workspace' tag='P' /&gt;" Guid="aca0095b-8fce-43b2-99fc-d579ecc59bd8" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RPA Developer | Sanko Holding | LinkedIn' /&gt;" SearchSteps="Selector, SemanticSelector" SemanticSelectorArgument="*title*" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="0c6bac2390b4bbfd2227191524aba55f.jpg" xmlns="">0xXydB-CD9EyQ9Prox7OC8A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetAttributeGeneric</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

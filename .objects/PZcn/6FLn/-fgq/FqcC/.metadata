@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Hızlı Erişim Başlangıcı…",
+  "Type": "Element",
+  "Id": "FqcC-WKI60SC4rVLKWZC_w",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/FqcC-WKI60SC4rVLKWZC_w",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/-fgqjdTsOU-DM0iDRmOBBw",
+  "Created": "2026-04-30T08:13:39.5219983Z",
+  "Updated": "2026-04-30T08:13:39.5219983Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

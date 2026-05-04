@@ -1,0 +1,14 @@
+﻿{
+  "Name": "KariyerNet",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "Z_ko82WO90eI3-Swzx5GsQ",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/Z_ko82WO90eI3-Swzx5GsQ",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/-fgqjdTsOU-DM0iDRmOBBw",
+  "Created": "2026-04-30T08:14:33.6450418Z",
+  "Updated": "2026-04-30T08:14:33.6450418Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

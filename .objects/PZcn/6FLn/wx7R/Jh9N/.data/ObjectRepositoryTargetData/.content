@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="aTUCNKKYiE6e7pC68VVi4Q" Reference="7VZTF7brdUePJe1ah2G08w/Jh9N9OVaMUiLjIL4TcEYzw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="kariyer.net/is-ilanlari" CVScreenId="232951b2-b9d0-4641-bb5a-a2bc114a134b" CvTextArea="752, 824, 17, 21" CvTextArgument="¿" CvType="Text" DesignTimeRectangle="752, 825, 20, 20" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='kariyer-icons' parentid='__layout' tag='I' /&gt;" Guid="8dee6c3c-6820-4594-b1c5-592cfa867c6b" ScopeSelectorArgument="&lt;html app='chrome.exe' title='İş İlanları - Güncel İş Fırsatları' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="322e28f368146dde4c1a0d784a901b18.jpg" xmlns="">0l8ZQlU-a3Um4tIBCNja6lw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

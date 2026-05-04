@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="z1nzSUlSlUadRj1qhHudTA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/view/4396969821" CVScreenId="a67f95e4-8307-4520-8818-3ed4defed494" DesignTimeRectangle="16, 57, 44, 43" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Robotik Otomasyon Mühendisi | Aselsan | LinkedIn - Yüksek bellek*' role='pane' /&gt;&lt;ctrl name='Geri' role='push button' /&gt;" Guid="1afaf9a4-3117-4b5c-8fec-4bf595733b58" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='Robotik Otomasyon Mühendisi | Aselsan | LinkedIn - Google Chrome' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="b1323a049298411050de004a4e1c1579.jpg" xmlns="">0wnywNl1xvUOs7U6AAQJYNw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

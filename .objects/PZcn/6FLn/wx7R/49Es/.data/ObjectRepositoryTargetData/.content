@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="1xqaXMQ3l027Yjstrgfq3Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="kariyer.net/is-ilanlari" CVScreenId="258e4ed6-cdda-4632-b591-b45c74a8171e" CvElementArea="1103, 261, 115, 49" CvTextArea="1136, 272, 50, 25" CvTextArgument="İş Ara" CvType="Button" DesignTimeRectangle="1139, 273, 45, 26" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='                 İş Ara               ' parentid='search-top' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='İş Ara' /&gt;" Guid="fd4707e2-6eed-47d1-86f6-6c49aaf44497" ScopeSelectorArgument="&lt;html app='chrome.exe' title='İş İlanları - Güncel İş Fırsatları' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="258e4ed6-cdda-4632-b591-b45c74a8171e" CvElementArea="1103, 261, 115, 49" CvTextArea="1136, 272, 50, 25" CvTextArgument="İş Ara" CvType="Button" DesignTimeRectangle="1106, 264, 110, 45" ElementType="Button" FuzzySelectorArgument="&lt;webctrl parentid='search-top' tag='BUTTON' type='' class='kds-action-button kds-primary kds-medium kds-color-primary kds-rounded-medium kds-font-medium kds-space-small kds-full-width' aaname='                   İş Ara                ' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='İş Ara' /&gt;" Guid="fb89f31c-8b1e-4909-9553-a54d9df933a2" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2d61d3643a63ac4b330b60568eb7125c.jpg" xmlns="">0Vuv9CGZMnkmTSjuU_gvD8Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

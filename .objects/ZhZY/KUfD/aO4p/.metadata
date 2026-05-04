@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Chrome RPA Developer  Sanko Holding  LinkedIn(1)",
+  "Type": "Screen",
+  "Id": "aO4phG8AQk2naol91N4dqw",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/aO4phG8AQk2naol91N4dqw",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/KUfDyGhXbE63N0Fjst2l5A",
+  "Created": "2026-04-22T07:52:25.9906204Z",
+  "Updated": "2026-04-22T11:47:01.4529205Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

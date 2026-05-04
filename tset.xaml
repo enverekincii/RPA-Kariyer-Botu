@@ -1,0 +1,1130 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="tset" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="tset_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:sd2="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ue="clr-namespace:UiPath.Excel;assembly=UiPath.Excel.Activities" xmlns:ueab="clr-namespace:UiPath.Excel.Activities.Business;assembly=UiPath.Excel.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:uuam="clr-namespace:UiPath.UIAutomationNext.Activities.Models;assembly=UiPath.UIAutomationNext.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Model</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>System.Text.RegularExpressions</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>UiPath.Excel.Activities</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <sap:WorkflowViewStateService.ViewState>
+    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+      <x:Boolean x:Key="ShouldExpandAll">True</x:Boolean>
+    </scg:Dictionary>
+  </sap:WorkflowViewStateService.ViewState>
+  <Sequence DisplayName="tset" sap:VirtualizedContainerService.HintSize="790.4,16924" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="AttributeTest" />
+      <Variable x:TypeArguments="ui:UiElement" Name="deneeme" />
+      <Variable x:TypeArguments="x:String" Default="Contro" Name="str_anahtar_kelime" />
+      <Variable x:TypeArguments="s:String[]" Name="arr_keyword" />
+      <Variable x:TypeArguments="sd2:DataTable" Name="SonucTablosu" />
+      <Variable x:TypeArguments="x:Int32" Default="0" Name="CurrentIndex" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:BuildDataTable DataTable="[SonucTablosu]" DisplayName="Build Data Table" sap:VirtualizedContainerService.HintSize="790.4,92" sap2010:WorkflowViewState.IdRef="BuildDataTable_1" TableInfo="&lt;NewDataSet&gt;&#xA;  &lt;xs:schema id=&quot;NewDataSet&quot; xmlns=&quot;&quot; xmlns:xs=&quot;http://www.w3.org/2001/XMLSchema&quot; xmlns:msdata=&quot;urn:schemas-microsoft-com:xml-msdata&quot;&gt;&#xA;    &lt;xs:element name=&quot;NewDataSet&quot; msdata:IsDataSet=&quot;true&quot; msdata:MainDataTable=&quot;TableName&quot; msdata:UseCurrentLocale=&quot;true&quot;&gt;&#xA;      &lt;xs:complexType&gt;&#xA;        &lt;xs:choice minOccurs=&quot;0&quot; maxOccurs=&quot;unbounded&quot;&gt;&#xA;          &lt;xs:element name=&quot;TableName&quot;&gt;&#xA;            &lt;xs:complexType&gt;&#xA;              &lt;xs:sequence&gt;&#xA;                &lt;xs:element name=&quot;Unvan&quot; msdata:Caption=&quot;&quot; minOccurs=&quot;0&quot;&gt;&#xA;                  &lt;xs:simpleType&gt;&#xA;                    &lt;xs:restriction base=&quot;xs:string&quot;&gt;&#xA;                      &lt;xs:maxLength value=&quot;100&quot; /&gt;&#xA;                    &lt;/xs:restriction&gt;&#xA;                  &lt;/xs:simpleType&gt;&#xA;                &lt;/xs:element&gt;&#xA;                &lt;xs:element name=&quot;İlan_x0020_Url&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;                &lt;xs:element name=&quot;Firma_x0020_Bilgisi&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;                &lt;xs:element name=&quot;Konum_x0020_Bilgisi&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;                &lt;xs:element name=&quot;Yayın_x0020_Tarihi&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;              &lt;/xs:sequence&gt;&#xA;            &lt;/xs:complexType&gt;&#xA;          &lt;/xs:element&gt;&#xA;        &lt;/xs:choice&gt;&#xA;      &lt;/xs:complexType&gt;&#xA;    &lt;/xs:element&gt;&#xA;  &lt;/xs:schema&gt;&#xA;&lt;/NewDataSet&gt;">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:BuildDataTable>
+    <Sequence DisplayName="The whole process" sap:VirtualizedContainerService.HintSize="790.4,16808.8" sap2010:WorkflowViewState.IdRef="Sequence_10">
+      <Sequence.Variables>
+        <Variable x:TypeArguments="x:String" Name="listeUrl" />
+        <Variable x:TypeArguments="x:String" Name="meslekSecimi" />
+        <Variable x:TypeArguments="x:String" Name="keywords" />
+        <Variable x:TypeArguments="x:Int32" Default="0" Name="uygunSayac" />
+      </Sequence.Variables>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <ui:InputDialog Options="{x:Null}" OptionsString="{x:Null}" DisplayName="Input Dialog" sap:VirtualizedContainerService.HintSize="756.8,273.6" sap2010:WorkflowViewState.IdRef="InputDialog_1" IsPassword="False" Label="Hangi mesleğin iş ilanlarını aramak istiyorsunuz?" Title="İş İlan Arama Robotuna Hoşgeldiniz" TopMost="False">
+        <ui:InputDialog.Result>
+          <OutArgument x:TypeArguments="x:String">[meslekSecimi]</OutArgument>
+        </ui:InputDialog.Result>
+      </ui:InputDialog>
+      <Assign sap:VirtualizedContainerService.HintSize="756.8,174.4" sap2010:WorkflowViewState.IdRef="Assign_2">
+        <Assign.To>
+          <OutArgument x:TypeArguments="x:String">[listeUrl]</OutArgument>
+        </Assign.To>
+        <Assign.Value>
+          <InArgument x:TypeArguments="x:String">["https://www.linkedin.com/jobs/search/?keywords=" + meslekSecimi]</InArgument>
+        </Assign.Value>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </Assign>
+      <ui:InputDialog Options="{x:Null}" DisplayName="Input Dialog" sap:VirtualizedContainerService.HintSize="756.8,327.2" sap2010:WorkflowViewState.IdRef="InputDialog_3" IsPassword="False" Label="Lütfen anahtar kelimeleri aralarına virgül koyarak giriniz" OptionsString="," Title="Anahtar kelimelerinizi girebilirsiniz." TopMost="False">
+        <ui:InputDialog.Result>
+          <OutArgument x:TypeArguments="x:String">[keywords]</OutArgument>
+        </ui:InputDialog.Result>
+      </ui:InputDialog>
+      <Assign sap:VirtualizedContainerService.HintSize="756.8,174.4" sap2010:WorkflowViewState.IdRef="Assign_11">
+        <Assign.To>
+          <OutArgument x:TypeArguments="s:String[]">[arr_keyword]</OutArgument>
+        </Assign.To>
+        <Assign.Value>
+          <InArgument x:TypeArguments="s:String[]">[keywords.Split(","c).Select(Function(s) s.Trim()).ToArray()]</InArgument>
+        </Assign.Value>
+      </Assign>
+      <Sequence DisplayName="LinkedIn'a giriş" sap:VirtualizedContainerService.HintSize="756.8,15776" sap2010:WorkflowViewState.IdRef="Sequence_28">
+        <Sequence.Variables>
+          <Variable x:TypeArguments="x:Int32" Default="0" Name="sayfaNo" />
+        </Sequence.Variables>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+        <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="Chrome Yeni Sekme(1)" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="723.2,15073.6" sap2010:WorkflowViewState.IdRef="NApplicationCard_7" InteractionMode="DebuggerApi" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.IfNotOpen]" ScopeGuid="ebf386ab-e559-4a42-b960-9327d420a36e" Version="V2">
+          <uix:NApplicationCard.Body>
+            <ActivityAction x:TypeArguments="x:Object">
+              <ActivityAction.Argument>
+                <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+              </ActivityAction.Argument>
+              <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="721.6,14871.2" sap2010:WorkflowViewState.IdRef="Sequence_25">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <Delay Duration="00:00:08" sap:VirtualizedContainerService.HintSize="688,126.4" sap2010:WorkflowViewState.IdRef="Delay_1">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </Delay>
+                <Sequence DisplayName="İlan Arayışı" sap:VirtualizedContainerService.HintSize="688,1200" sap2010:WorkflowViewState.IdRef="Sequence_15">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'İş İlanları'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,197.6" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="ebf386ab-e559-4a42-b960-9327d420a36e" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="linkedin.com/feed" CVScreenId="168d1cfc-fd0f-4782-86e1-c3e03d9ff65f" CvTextArea="1025, 264, 46, 16" CvTextArgument="İş İlanları" CvType="Text" DesignTimeRectangle="1013, 263, 58, 19" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='         İş İlanları       ' parentid='global-nav' tag='SPAN' /&gt;" Guid="24a0110a-3077-4e61-9ae2-5f093c82c8cb" InformativeScreenshot="ea745ec45a0743cff3657a7ab6fe4aa6.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*LinkedIn' /&gt;" SearchSteps="Selector, CV, SemanticSelector" SemanticSelectorArgument="Text label for the button to access job listings" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target CVScreenId="168d1cfc-fd0f-4782-86e1-c3e03d9ff65f" CvElementArea="1026, 231, 32, 29" CvType="Icon" DesignTimeRectangle="1029, 235, 25, 23" ElementType="Icon" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;header&amp;gt;div&amp;gt;nav&amp;gt;ul&amp;gt;li&amp;gt;a&amp;gt;div&amp;gt;div&amp;gt;li-icon&amp;gt;svg&amp;gt;path' idx='2' parentid='global-nav' tag='path' /&gt;" Guid="95464a33-a66d-440a-94ea-e950bdd6ae7d" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAB0AAAAbCAYAAACAyoQSAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAFFSURBVEhL7ZQ7ioRAGITntEYGaiJ4EBODic18YOAJhGFiB73BGAga+f6XalC27UXd3XYm2C0o0P6r6wvs9jJNE73aF3qDDkPruqbb7UZRFFEQBJyxhhkyR3QImqYpaZpGiqJsGhlk97QL7fv+EPAzGHu2tAt9Pp9Loeu61HXdOsLWMJtz2LOlXWie50vZ4/FYjxdhNuewZ0sLNMsy4YDA1+t1KcPzev6dHBgcFIvr7yPbYPxDT7MAxV9lHZJtMDhokiRCSLbB4KBlWZKqqkJQltENBgdt25ZdcNM0hQ2/NTpxR8HgoGEYku/7NI4jFUXBQjKMrmEYyPM8xuCg8+k1DINs2xb+Jj81unRdZ914/xJ6pv8wNI5jISTbYHDQ+/0uhGQbDA7aNM0pd3S2ZVmMwUGhqqrIcRypcHShE92zOOir9BboB5o+G3/lExHlAAAAAElFTkSuQmCC" SearchSteps="Selector, CV" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NClick.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NClick>
+                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'INPUT r19'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,249.6" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="DebuggerApi" ScopeIdentifier="ebf386ab-e559-4a42-b960-9327d420a36e" Text="[string.Format(&quot;{0}[k(enter)]&quot;, meslekSecimi)]" Version="V5">
+                    <uix:NTypeInto.Target>
+                      <uix:TargetAnchorable BrowserURL="linkedin.com/jobs" CVScreenId="9cdbed62-036a-4476-9e91-263e165ceb11" CvElementArea="314, 168, 231, 47" CvType="InputBox" DesignTimeRectangle="317, 236, 226, 43" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='INPUT' /&gt;" Guid="15799421-cc44-406c-8d3a-fab590495096" InformativeScreenshot="795bad0739cb07e8341c8d0725d83391.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*İş İlanları | LinkedIn' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                            <uix:Target DesignTimeRectangle="553, 171, 226, 43" ElementType="InputBox" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;header&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;input' tag='INPUT' /&gt;" Guid="6c868495-6bda-4200-89eb-de5d447af149" SearchSteps="Selector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NTypeInto.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NTypeInto>
+                  <Assign sap:VirtualizedContainerService.HintSize="416,178.4" sap2010:WorkflowViewState.IdRef="Assign_3">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:Int32">[sayfaNo]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:Int32">0</InArgument>
+                    </Assign.Value>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </Assign>
+                  <Assign sap:VirtualizedContainerService.HintSize="416,178.4" sap2010:WorkflowViewState.IdRef="Assign_4">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:Int32">[uygunSayac]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:Int32">0</InArgument>
+                    </Assign.Value>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </Assign>
+                  <Assign sap:VirtualizedContainerService.HintSize="416,178.4" sap2010:WorkflowViewState.IdRef="Assign_5">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[listeUrl]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">["https://www.linkedin.com/jobs/search/?keywords=" + meslekSecimi + "&amp;start=" + sayfaNo.ToString]</InArgument>
+                    </Assign.Value>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </Assign>
+                  <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="416,117.6" sap2010:WorkflowViewState.IdRef="Delay_2" />
+                </Sequence>
+                <ui:InterruptibleWhile CurrentIndex="{x:Null}" DisplayName="While" sap:VirtualizedContainerService.HintSize="688.0000000000001,14391.2" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_1">
+                  <ui:InterruptibleWhile.Body>
+                    <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="686.4,14292.8" sap2010:WorkflowViewState.IdRef="Sequence_24">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <Sequence DisplayName="Bilgiler" sap:VirtualizedContainerService.HintSize="652.8,14228.8" sap2010:WorkflowViewState.IdRef="Sequence_23">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll 'Aktif iş ayrıntılarına …'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="619.2,301.6" sap2010:WorkflowViewState.IdRef="NMouseScroll_1" InteractionMode="HardwareEvents" MovementUnits="30" ScopeIdentifier="ebf386ab-e559-4a42-b960-9327d420a36e" Version="V5">
+                          <uix:NMouseScroll.Target>
+                            <uix:TargetAnchorable BrowserURL="linkedin.com/jobs/search" DesignTimeRectangle="255, 377, 629, 772" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='main' tag='DIV' visibleinnertext='*Aktif iş ayrıntılarına geçin*' /&gt;" Guid="1d61f818-a8dc-4cc9-bb04-f623bea72054" InformativeScreenshot="31453c703b858255f8475a65d9681133.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*Bölgesindeki İş İlanları | LinkedIn' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NMouseScroll.Target>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </uix:NMouseScroll>
+                        <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="619.2,126.4" sap2010:WorkflowViewState.IdRef="Delay_3" />
+                        <uix:NForEachUiElement DisplayName="For Each UI Element 'UL(5)'" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='CurrentElement'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;column exact='1' name='Column0' attr='fulltext'&gt;&lt;webctrl tag='li' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='a' idx='1' /&gt;&lt;webctrl tag='span' idx='1' /&gt;&lt;webctrl tag='strong' idx='1' /&gt;&lt;/column&gt;&lt;/extract&gt;" sap:VirtualizedContainerService.HintSize="619.2,11761.6" sap2010:WorkflowViewState.IdRef="NForEachUiElement_1" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="ebf386ab-e559-4a42-b960-9327d420a36e" Version="V5">
+                          <uix:NForEachUiElement.Body>
+                            <ActivityAction x:TypeArguments="x:Int32">
+                              <ActivityAction.Argument>
+                                <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentIndex" />
+                              </ActivityAction.Argument>
+                              <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="593.6,11452" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+                                <TryCatch.Try>
+                                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="592,10978.4" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                                    <Sequence.Variables>
+                                      <Variable x:TypeArguments="x:String" Name="TumMetin" />
+                                      <Variable x:TypeArguments="x:String" Name="Sehir" />
+                                      <Variable x:TypeArguments="x:String" Name="Zaman" />
+                                    </Sequence.Variables>
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="558.4,126.4" sap2010:WorkflowViewState.IdRef="Delay_4">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </Delay>
+                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="558.4,177.6" sap2010:WorkflowViewState.IdRef="NClick_2" InUiElement="[CurrentElement]" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="ebf386ab-e559-4a42-b960-9327d420a36e" Version="V5">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </uix:NClick>
+                                    <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll 'Aktif iş ayrıntılarına …'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="558.4,301.6" sap2010:WorkflowViewState.IdRef="NMouseScroll_2" InteractionMode="HardwareEvents" MovementUnits="15" ScopeIdentifier="ebf386ab-e559-4a42-b960-9327d420a36e" Version="V5">
+                                      <uix:NMouseScroll.Target>
+                                        <uix:TargetAnchorable BrowserURL="linkedin.com/jobs/search" ContentHash="FssS7rYws0m500No8kFAmw" DesignTimeRectangle="885, 366, 780, 783" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='jobs-search__job-details--wrapper' parentid='main' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl class='jobs-search__job-details--wrapper' parentid='main' tag='DIV' type='' aaname='                                        ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='ISS Türkiye&amp;#xA;Paylaş&amp;#xA;Daha fazla seçenek göster&amp;#xA;IT – RPA Application Development Executive (UiPath) &amp;#xA;İstanbul, Türkiye · 1 hafta önce · 100 başvurudan fazla&amp;#xA;&amp;#xA;İşe alım uzmanı tarafından tanıtılıyor · Henüz yanıt içgörüsü yok&amp;#xA;&amp;#xA;Hybrid&amp;#xA;Tam Zamanlı&amp;#xA;  6 yetenekten 1 tanesi eşleşiyor&amp;#xA;İş terchileriniz eşleşiyor, iş ilanı türü {}.&amp;#xA;Kolay Başvuru&amp;#xA;Kaydedildi&amp;#xA;IT – RPA Application Development Executive (UiPath)  - ISS Türkiye iş ilanı kaydedildi&amp;#xA;Diğer 100 başvurana kıyasla durumunuzu öğrenin&amp;#xA;&amp;#xA;Başvuranlara dair özel içgörülere erişin, geri dönüş alma şansınızın en yüksek olduğu iş ilanlarını görün ve daha fazla avantajdan yararlanın.&amp;#xA;&amp;#xA;0 TRY ile Premium’u deneyin&amp;#xA;Ulaşabileceğiniz kişiler&amp;#xA;DÜZCE ÜNİVERSİTESİ logosu&amp;#xA;DÜZCE ÜNİVERSİTESİ mezunu&amp;#xA;Tümünü gör&amp;#xA;İşe alım takımı ile tanışın&amp;#xA;Dora Timur  &amp;#xA; 3.&amp;#xA;Strategic HR Executive at ISS Turkey | Certified Assessor | Talent &amp;amp; People Strategy&amp;#xA;İş ilanını yayınlayan&amp;#xA;Mesaj&amp;#xA;İş ilanı hakkında&amp;#xA;&amp;#xA;Who We Are&amp;#xA;&amp;#xA;ISS is a global leader in facility services and workplace experiences, operating in more than 30 countries worldwide. Our mission is to make the world work better. At ISS, people are our greatest asset and the heart of everything we do.&amp;#xA;&amp;#xA;&amp;#xA;&amp;#xA;&amp;#xA;Position Summary&amp;#xA;&amp;#xA;The RPA (UiPath) Application Development Executive is responsible for leading end-to-end automation initiatives by identifying process improvement opportunities and delivering scalable RPA solutions. This role bridges business and technology, ensuring effective translation of business needs into technical automation outcomes. The position plays a key role in defining RPA strategy, establishing governance standards, and ensuring the sustainable performance and continuous improvement of automation processes. &amp;#xA;&amp;#xA;&amp;#xA;&amp;#xA;&amp;#xA;Key Responsibilities&amp;#xA;&amp;#xA;Identify and analyze internal business processes for Robotic Process Automation (RPA) opportunities and lead end-to-end solution design on the UiPath platform&amp;#xA;Take an active role in RPA development, testing, and deployment phases, managing the full Software Development Life Cycle (SDLC)&amp;#xA;Manage communication between business units and technical teams to prioritize automation requirements&amp;#xA;Map complex business processes, create process design documents (PDD/SDD), and ensure comprehensive reporting&amp;#xA;Monitor the performance of existing robots, manage troubleshooting, and coordinate continuous improvement initiatives&amp;#xA;Collaborate with stakeholders to define RPA strategies and establish a scalable automation architecture&amp;#xA;&amp;#xA;&amp;#xA;&amp;#xA;&amp;#xA;Qualifications&amp;#xA;&amp;#xA;Degree in Computer Engineering, Industrial Engineering, or a related technical field&amp;#xA;Minimum 5–7 years of experience in Information Technology and process automation within a corporate environment&amp;#xA;Extensive hands-on experience and technical expertise in UiPath tools (Studio, Orchestrator, Action Center, etc.)&amp;#xA;Strong understanding of the Software Development Life Cycle (SDLC) and Agile methodologies&amp;#xA;Experience in automating ERP systems (Logo, Windows applications, web applications, etc.), as well as finance and accounting reporting processes, is a plus&amp;#xA;Strong problem-solving skills with a focus on root cause analysis and sustainable solutions&amp;#xA;Excellent planning, time management, and presentation skills&amp;#xA;Ability to handle complex business processes and ambiguity with a proactive mindset&amp;#xA;&amp;#xA;&amp;#xA;&amp;#xA;&amp;#xA;Application Process&amp;#xA;&amp;#xA;If you are ready to bring your expertise and leadership to ISS Türkiye, we encourage you to apply today. Join us in our mission to make the world work better.&amp;#xA;&amp;#xA;&amp;#xA;&amp;#xA;&amp;#xA;ISS is an equal opportunity employer, committed to diversity and inclusion.&amp;#xA;&amp;#xA;&amp;#xA;&amp;#xA;&amp;#xA;Become more. Become ISS.&amp;#xA;&amp;#xA;Premium ile hedeflerinize daha hızlı ulaşın&amp;#xA;&amp;#xA;Özel başvuru içgörülerine erişin, en önemli başvuran olduğunuz iş ilanlarını ve daha fazlasını görün&amp;#xA;&amp;#xA;Rabia ÖZTÜRK ve milyonlarca diğer üye Premium kullanıyor&amp;#xA;&amp;#xA;0 TRY ile Premium’u deneyin&amp;#xA;&amp;#xA;1 ay boyunca ücretsiz deneyin. Sorunsuzca iptal edilebilir. Deneme süreniz bitmeden 7 gün önce hatırlatma yapılır.&amp;#xA;&amp;#xA;Şirket hakkında&amp;#xA;ISS Türkiye&amp;#xA;70.182 takipçi&amp;#xA;Takip Et&amp;#xA;Tesis Hizmetleri  10.001+ çalışan  LinkedIn‘de 4.628 kişi&amp;#xA;&amp;#xA;ISS, a leading workplace experience and facility management company, provides placemaking solutions that contribute to better business performance and makes life easier, more productive and enjoyable – delivered to high standards by people who care.&amp;#xA;…&amp;#xA;daha fazla göster&amp;#xA;&amp;#xA;İleride bizimle çalışmak ister misiniz?&amp;#xA;&amp;#xA;Bir şirketle ilgilendiklerini belirten üyelerin, kariyer uzmanlarından mesaj alma şansı 2 kat daha fazla olabilir. Daha fazla bilgi&amp;#xA;Şirketimiz ile çalışma konusunda daha fazla bilgi edinin&amp;#xA;&amp;#xA;İlgileniyorum&amp;#xA;Daha fazla göster' /&gt;" Guid="0a31cf2a-b0f0-490f-8ba6-9f8a509c04da" InformativeScreenshot="4a2490278f009a064226d6ccc5e790db.jpg" Reference="7VZTF7brdUePJe1ah2G08w/2tDUjJMmmk20ZP-NwSQt_w" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*Bölgesindeki İş İlanları | LinkedIn' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                      </uix:NMouseScroll.Target>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </uix:NMouseScroll>
+                                    <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="558.4,126.4" sap2010:WorkflowViewState.IdRef="Delay_5" />
+                                    <uix:NGetText DisplayName="Get Text 'Sanko Holding Paylaş Da…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="558.4,146.4" sap2010:WorkflowViewState.IdRef="NGetText_15" ScopeIdentifier="ebf386ab-e559-4a42-b960-9327d420a36e" TextString="[TumMetin]" Version="V5">
+                                      <uix:NGetText.Target>
+                                        <uix:TargetAnchorable BrowserURL="linkedin.com/jobs/search" DesignTimeRectangle="885, 366, 780, 783" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='jobs-search__job-details--wrapper' parentid='main' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl class='jobs-search__job-details--wrapper' parentid='main' tag='DIV' type='' aaname='                                        ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="14849fae-e334-44e4-93c2-ecafbc52bc06" ImageBase64="" InformativeScreenshot="3b9e4a17562791ec1012298031b2354a.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*Bölgesindeki İş İlanları | LinkedIn' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                      </uix:NGetText.Target>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </uix:NGetText>
+                                    <If Condition="[arr_keyword.Any(Function(k) System.Text.RegularExpressions.Regex.IsMatch(TumMetin, &quot;\b&quot; + System.Text.RegularExpressions.Regex.Escape(k) + &quot;\b&quot;, System.Text.RegularExpressions.RegexOptions.IgnoreCase))]" sap:VirtualizedContainerService.HintSize="558.4,10036" sap2010:WorkflowViewState.IdRef="If_1">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <If.Then>
+                                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="556.8,9668.8" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                                          <Sequence.Variables>
+                                            <Variable x:TypeArguments="x:String" Name="Unvan" />
+                                            <Variable x:TypeArguments="x:String" Name="Tarih" />
+                                            <Variable x:TypeArguments="s:String[]" Name="YayınTarih" />
+                                            <Variable x:TypeArguments="x:String" Name="Eklenecek_Tarih" />
+                                            <Variable x:TypeArguments="x:String" Name="Firma" />
+                                            <Variable x:TypeArguments="x:String" Name="Konum" />
+                                            <Variable x:TypeArguments="x:String" Name="Baglantı" />
+                                            <Variable x:TypeArguments="s:String[]" Name="arr_Keyword" />
+                                            <Variable x:TypeArguments="ui:UiElement" Name="Second" />
+                                          </Sequence.Variables>
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="523.2,126.4" sap2010:WorkflowViewState.IdRef="Delay_6">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </Delay>
+                                          <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="523.2,693.6" sap2010:WorkflowViewState.IdRef="TryCatch_3">
+                                            <TryCatch.Try>
+                                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Robotik Otomasyon Mühen…(2)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="449.6,161.6" sap2010:WorkflowViewState.IdRef="NClick_3" InteractionMode="Simulate" KeyModifiers="[UiPath.UIAutomationNext.Enums.NKeyModifiers.Ctrl]" MouseButton="Left" ScopeIdentifier="ebf386ab-e559-4a42-b960-9327d420a36e" Version="V5">
+                                                <uix:NClick.Target>
+                                                  <uix:TargetAnchorable BrowserURL="linkedin.com/jobs/search" CVScreenId="42cda6b0-af65-48f2-9a7a-8180fdc19864" ContentHash="lJTC8Cc2OECYaSvkg8yQ6A" DesignTimeRectangle="915, 446, 602, 80" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='A' class='ember-view' href='/jobs/view/*' parentclass='t-24 t-bold inline' /&gt;" Guid="496a7227-3268-45da-9a55-4040212161f4" InformativeScreenshot="b6b57e0b46248b2ab7ea1f425b534841.jpg" Reference="7VZTF7brdUePJe1ah2G08w/yH6V4orM-UO98fzebWYrOQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*Bölgesindeki İş İlanları | LinkedIn' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                </uix:NClick.Target>
+                                                <sap:WorkflowViewStateService.ViewState>
+                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                  </scg:Dictionary>
+                                                </sap:WorkflowViewStateService.ViewState>
+                                              </uix:NClick>
+                                            </TryCatch.Try>
+                                            <TryCatch.Catches>
+                                              <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_3">
+                                                <ActivityAction x:TypeArguments="s:Exception">
+                                                  <ActivityAction.Argument>
+                                                    <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                                                  </ActivityAction.Argument>
+                                                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="449.6,233.6" sap2010:WorkflowViewState.IdRef="Sequence_34">
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,169.6" sap2010:WorkflowViewState.IdRef="LogMessage_28" Level="Warn" Message="[&quot;Tıklama hatası oluştu: &quot; +exception.Message]" />
+                                                  </Sequence>
+                                                </ActivityAction>
+                                              </Catch>
+                                            </TryCatch.Catches>
+                                            <TryCatch.Finally>
+                                              <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="449.6,94.4" sap2010:WorkflowViewState.IdRef="Sequence_33">
+                                                <sap:WorkflowViewStateService.ViewState>
+                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                  </scg:Dictionary>
+                                                </sap:WorkflowViewStateService.ViewState>
+                                              </Sequence>
+                                            </TryCatch.Finally>
+                                          </TryCatch>
+                                          <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="523.2,126.4" sap2010:WorkflowViewState.IdRef="Delay_7">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </Delay>
+                                          <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="523.2,260.8" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_1" InteractionMode="HardwareEvents" ScopeIdentifier="ebf386ab-e559-4a42-b960-9327d420a36e" Shortcuts="[d(hk)][d(ctrl)]2[u(ctrl)][u(hk)]" Version="V5">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </uix:NKeyboardShortcuts>
+                                          <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="523.2,8280" sap2010:WorkflowViewState.IdRef="TryCatch_2">
+                                            <TryCatch.Try>
+                                              <uix:NApplicationCard AttachMode="ByInstance" DisplayName="2.Sekmedeki İşlemler" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="521.6,7526.4" sap2010:WorkflowViewState.IdRef="NApplicationCard_6" InteractionMode="DebuggerApi" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.Never]" ScopeGuid="43713d13-2b6e-4266-a170-07fcf07e9bb5" Version="V2">
+                                                <uix:NApplicationCard.Body>
+                                                  <ActivityAction x:TypeArguments="x:Object">
+                                                    <ActivityAction.Argument>
+                                                      <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                                                    </ActivityAction.Argument>
+                                                    <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="520,7356" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                                                      <Sequence.Variables>
+                                                        <Variable x:TypeArguments="x:Boolean" Name="isLoaded">
+                                                          <Variable.Default>
+                                                            <Literal x:TypeArguments="x:Boolean" />
+                                                          </Variable.Default>
+                                                        </Variable>
+                                                        <Variable x:TypeArguments="x:String" Name="jobTitle" />
+                                                        <Variable x:TypeArguments="ui:UiElement" Name="deneeme" />
+                                                        <Variable x:TypeArguments="x:String" Name="fulltext" />
+                                                        <Variable x:TypeArguments="x:Int32" Default="0" Name="CurrentIndex" />
+                                                        <Variable x:TypeArguments="x:Int32" Default="0" Name="gizlisayac" />
+                                                      </Sequence.Variables>
+                                                      <sap:WorkflowViewStateService.ViewState>
+                                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                        </scg:Dictionary>
+                                                      </sap:WorkflowViewStateService.ViewState>
+                                                      <ui:InterruptibleDoWhile CurrentIndex="{x:Null}" DisplayName="Do While" sap:VirtualizedContainerService.HintSize="486.4,1415.2" sap2010:WorkflowViewState.IdRef="InterruptibleDoWhile_1">
+                                                        <ui:InterruptibleDoWhile.Body>
+                                                          <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="484.8,1280.8" sap2010:WorkflowViewState.IdRef="Sequence_48">
+                                                            <sap:WorkflowViewStateService.ViewState>
+                                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                              </scg:Dictionary>
+                                                            </sap:WorkflowViewStateService.ViewState>
+                                                            <uix:NCheckState DisplayName="Check App State '61 yıl önce'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="451.2,1216.8" sap2010:WorkflowViewState.IdRef="NCheckState_2" ScopeIdentifier="43713d13-2b6e-4266-a170-07fcf07e9bb5" Version="V5">
+                                                              <uix:NCheckState.IfExists>
+                                                                <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="449.6,612" sap2010:WorkflowViewState.IdRef="Sequence_41">
+                                                                  <sap:WorkflowViewStateService.ViewState>
+                                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                                    </scg:Dictionary>
+                                                                  </sap:WorkflowViewStateService.ViewState>
+                                                                  <Delay Duration="00:00:03" sap:VirtualizedContainerService.HintSize="416,126.4" sap2010:WorkflowViewState.IdRef="Delay_19" />
+                                                                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,308" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_6" InteractionMode="HardwareEvents" ScopeIdentifier="43713d13-2b6e-4266-a170-07fcf07e9bb5" Shortcuts="[d(hk)][k(F5)][u(hk)]" Version="V5" />
+                                                                  <Delay Duration="00:00:03" sap:VirtualizedContainerService.HintSize="416,113.6" sap2010:WorkflowViewState.IdRef="Delay_20" />
+                                                                </Sequence>
+                                                              </uix:NCheckState.IfExists>
+                                                              <uix:NCheckState.IfNotExists>
+                                                                <Sequence sap2010:Annotation.AnnotationText="" DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="449.6,264.8" sap2010:WorkflowViewState.IdRef="Sequence_42">
+                                                                  <sap:WorkflowViewStateService.ViewState>
+                                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                      <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                                                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                                    </scg:Dictionary>
+                                                                  </sap:WorkflowViewStateService.ViewState>
+                                                                  <Assign sap:VirtualizedContainerService.HintSize="416,169.6" sap2010:WorkflowViewState.IdRef="Assign_12">
+                                                                    <Assign.To>
+                                                                      <OutArgument x:TypeArguments="x:Boolean">[isLoaded]</OutArgument>
+                                                                    </Assign.To>
+                                                                    <Assign.Value>
+                                                                      <InArgument x:TypeArguments="x:Boolean">[True]</InArgument>
+                                                                    </Assign.Value>
+                                                                  </Assign>
+                                                                </Sequence>
+                                                              </uix:NCheckState.IfNotExists>
+                                                              <uix:NCheckState.Target>
+                                                                <uix:TargetAnchorable BrowserURL="linkedin.com/jobs/view/4398251532" CVScreenId="c3a52f2d-d78e-4ee3-8588-17e5cce4473b" ContentHash="nIpQxyiaM0i6UnHdCSbELw" CvTextArea="296, 471, 86, 17" CvTextArgument="61 yıl önce" CvType="Text" DesignTimeRectangle="299, 468, 83, 22" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='61 yıl önce' parentid='workspace' tag='SPAN' /&gt;" Guid="8fe621ff-4d98-4c37-9548-f02244a69129" InformativeScreenshot="06293362adc7431c621f053b7317e6a3.jpg" Reference="7VZTF7brdUePJe1ah2G08w/wnolNTLqFE-R8vTy1Mn3tQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*| * | LinkedIn' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                                                  <uix:TargetAnchorable.Anchors>
+                                                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                                      <uix:Target DesignTimeRectangle="285, 356, 929, 161" FuzzySelectorArgument="&lt;webctrl type='' parentid='workspace' tag='DIV' class='defd8bea cbd4d72a fc3d3814 _9084e637 e2601772 c9cbd3eb _883b96c8' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='NGSS&amp;#xA;&amp;#xA; &amp;#xA;&amp;#xA; · 61 yıl önce · 100’den fazla başvuru&amp;#xA;&amp;#xA;Başvuranlar aktif olarak inceleniyor' /&gt;" Guid="1638340b-062f-4592-98a2-8f339a0b4d62" SearchSteps="FuzzySelector" />
+                                                                    </scg:List>
+                                                                  </uix:TargetAnchorable.Anchors>
+                                                                </uix:TargetAnchorable>
+                                                              </uix:NCheckState.Target>
+                                                            </uix:NCheckState>
+                                                          </Sequence>
+                                                        </ui:InterruptibleDoWhile.Body>
+                                                        <ui:InterruptibleDoWhile.Condition>
+                                                          <VisualBasicValue x:TypeArguments="x:Boolean" DisplayName="Visual basic value" ExpressionText="isLoaded=False" sap2010:WorkflowViewState.IdRef="VisualBasicValue`1_1" />
+                                                        </ui:InterruptibleDoWhile.Condition>
+                                                      </ui:InterruptibleDoWhile>
+                                                      <uix:NGetText DisplayName="Get Text 'Sanko HoldingRPA Develo…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="486.4,197.6" sap2010:WorkflowViewState.IdRef="NGetText_14" ScopeIdentifier="43713d13-2b6e-4266-a170-07fcf07e9bb5" TextString="[fulltext]" Version="V5">
+                                                        <uix:NGetText.Target>
+                                                          <uix:TargetAnchorable BrowserURL="linkedin.com/jobs/view/4398500692" ContentHash="N_ErPfT1CEi6s3WHHJ_vXg" DesignTimeRectangle="255, 326, 989, 341" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='workspace' tag='DIV' /&gt;" Guid="f842aab3-5ad0-4e8d-a89b-38490e8e4fd7" InformativeScreenshot="78f82f66676edcd045eca3d8f5ca29fe.jpg" Reference="7VZTF7brdUePJe1ah2G08w/FjhALvcHl0WlTCSMS42-lA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*| * | LinkedIn' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                        </uix:NGetText.Target>
+                                                      </uix:NGetText>
+                                                      <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="486.4,178.4" sap2010:WorkflowViewState.IdRef="LogMessage_16" Level="Info" Message="[fulltext]" />
+                                                      <ui:Matches BuilderPattern="[A-ZÇĞİÖŞÜ][a-zğüşıöç]+,\s[A-ZÇĞİÖŞÜ].*?(?=\s·)" DisplayName="Şehir Bİlgisi" FirstMatch="[Sehir]" sap:VirtualizedContainerService.HintSize="486.4,96" sap2010:WorkflowViewState.IdRef="Matches_4" Input="[fulltext]" IsBuilderTabModified="True" Model="[{&quot;Index&quot;:0,&quot;OperationID&quot;:&quot;ADV&quot;,&quot;OperationName&quot;:&quot;Advanced&quot;,&quot;OperationValue&quot;:&quot;[A-ZÇĞİÖŞÜ][a-zğüşıöç]+,\\s[A-ZÇĞİÖŞÜ].*?(?=\\s·)&quot;,&quot;QuantifierFirstValue&quot;:&quot;1&quot;,&quot;QuantifierID&quot;:&quot;EXT&quot;,&quot;QuantifierName&quot;:&quot;Exactly&quot;,&quot;QuantifierSecondValue&quot;:null}]" Pattern="[A-ZÇĞİÖŞÜ][a-zğüşıöç]+,\s[A-ZÇĞİÖŞÜ].*?(?=\s·)" RegexOption="IgnoreCase, Compiled" />
+                                                      <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="486.4,178.4" sap2010:WorkflowViewState.IdRef="LogMessage_23" Message="[&quot;Şehir:&quot;+Sehir]" />
+                                                      <ui:Matches BuilderPattern="(?&lt;=·\s)\d+\s\w+\sönce" DisplayName="Zaman Bİlgisi" FirstMatch="[Zaman]" sap:VirtualizedContainerService.HintSize="486.4,96" sap2010:WorkflowViewState.IdRef="Matches_5" Input="[fulltext]" IsBuilderTabModified="True" Model="[{&quot;Index&quot;:0,&quot;OperationID&quot;:&quot;LIT&quot;,&quot;OperationName&quot;:&quot;Literal&quot;,&quot;OperationValue&quot;:&quot;(?&lt;=·\\s)\\d+\\s\\w+\\sönce&quot;,&quot;QuantifierFirstValue&quot;:&quot;1&quot;,&quot;QuantifierID&quot;:&quot;EXT&quot;,&quot;QuantifierName&quot;:&quot;Exactly&quot;,&quot;QuantifierSecondValue&quot;:null}]" Pattern="(?&lt;=·\s)\d+\s\w+\sönce" RegexOption="IgnoreCase, Compiled" />
+                                                      <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="486.4,178.4" sap2010:WorkflowViewState.IdRef="LogMessage_24" Level="Info" Message="[&quot;Zaman: &quot;+Zaman]" />
+                                                      <ui:Matches BuilderPattern="&quot;^.*?(?=\\s&quot; + Sehir + &quot;,\\sTürkiye)&quot;" DisplayName="Find Matching Patterns" FirstMatch="[Firma]" sap:VirtualizedContainerService.HintSize="486.4,96" sap2010:WorkflowViewState.IdRef="Matches_6" Input="[fulltext]" IsBuilderTabModified="True" Model="[{&quot;Index&quot;:0,&quot;OperationID&quot;:&quot;LIT&quot;,&quot;OperationName&quot;:&quot;Literal&quot;,&quot;OperationValue&quot;:&quot;\&quot;^.*?(?=\\\\s\&quot; + Sehir + \&quot;,\\\\sTürkiye)\&quot;&quot;,&quot;QuantifierFirstValue&quot;:&quot;1&quot;,&quot;QuantifierID&quot;:&quot;EXT&quot;,&quot;QuantifierName&quot;:&quot;Exactly&quot;,&quot;QuantifierSecondValue&quot;:null}]" Pattern="&quot;^.*?(?=\\s&quot; + Sehir + &quot;,\\sTürkiye)&quot;" RegexOption="IgnoreCase, Compiled" />
+                                                      <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="486.4,178.4" sap2010:WorkflowViewState.IdRef="LogMessage_25" Level="Info" Message="[Firma]" />
+                                                      <uix:NGetUrl CurrentUrl="[Baglantı]" DisplayName="Get URL" sap:VirtualizedContainerService.HintSize="486.4,125.6" sap2010:WorkflowViewState.IdRef="NGetUrl_2" ScopeIdentifier="43713d13-2b6e-4266-a170-07fcf07e9bb5" Version="V5" />
+                                                      <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="486.4,126.4" sap2010:WorkflowViewState.IdRef="Delay_17">
+                                                        <sap:WorkflowViewStateService.ViewState>
+                                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                          </scg:Dictionary>
+                                                        </sap:WorkflowViewStateService.ViewState>
+                                                      </Delay>
+                                                      <Sequence DisplayName="PDF işlemleri" sap:VirtualizedContainerService.HintSize="486.4,1314.4" sap2010:WorkflowViewState.IdRef="Sequence_16">
+                                                        <sap:WorkflowViewStateService.ViewState>
+                                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                          </scg:Dictionary>
+                                                        </sap:WorkflowViewStateService.ViewState>
+                                                        <ui:AddDataRow DataRow="{x:Null}" ArrayRow="[{Firma, Sehir, Zaman,Baglantı}]" DataTable="[SonucTablosu]" DisplayName="Add Data Row" sap:VirtualizedContainerService.HintSize="416,224" sap2010:WorkflowViewState.IdRef="AddDataRow_1">
+                                                          <sap:WorkflowViewStateService.ViewState>
+                                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                            </scg:Dictionary>
+                                                          </sap:WorkflowViewStateService.ViewState>
+                                                        </ui:AddDataRow>
+                                                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'daha fazla(2)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,248.8" sap2010:WorkflowViewState.IdRef="NClick_4" InteractionMode="Simulate" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="43713d13-2b6e-4266-a170-07fcf07e9bb5" Version="V5">
+                                                          <uix:NClick.Target>
+                                                            <uix:TargetAnchorable BrowserURL="linkedin.com/jobs/view/4382766300" CVScreenId="4ad8d664-fb8e-4df1-890b-e4d4e1c0dd72" CvTextArea="301, 831, 81, 18" CvTextArgument="daha fazla" CvType="Text" DesignTimeRectangle="298, 690, 83, 23" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='*aha*azla*' parentid='workspace' tag='SPAN' /&gt;" Guid="3ab30563-abae-41f9-9e32-3107fc871442" InformativeScreenshot="b12361066776b66a5cf749d443393f84.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*LinkedIn' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+                                                              <uix:TargetAnchorable.Anchors>
+                                                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                                  <uix:Target CVScreenId="713694f1-0843-45fd-bcee-e5b622d4ea72" CvTextArea="284, 666, 188, 18" CvTextArgument="Görev ve Sorumluluklar" CvType="Text" DesignTimeRectangle="285, 664, 186, 23" ElementType="Text" FuzzySelectorArgument="&lt;webctrl type='' isleaf='1' tag='STRONG' class='' aaname='Görev ve Sorumluluklar' matching:isleaf='fuzzy' fuzzylevel:isleaf='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Görev ve Sorumluluklar' /&gt;" Guid="7655f110-e3e1-4749-b738-83db0eb16627" SearchSteps="FuzzySelector, CV" />
+                                                                </scg:List>
+                                                              </uix:TargetAnchorable.Anchors>
+                                                            </uix:TargetAnchorable>
+                                                          </uix:NClick.Target>
+                                                          <sap:WorkflowViewStateService.ViewState>
+                                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                            </scg:Dictionary>
+                                                          </sap:WorkflowViewStateService.ViewState>
+                                                        </uix:NClick>
+                                                        <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,312" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_3" InteractionMode="HardwareEvents" ScopeIdentifier="43713d13-2b6e-4266-a170-07fcf07e9bb5" Shortcuts="[d(hk)][d(ctrl)]p[u(ctrl)][u(hk)]" Version="V5">
+                                                          <sap:WorkflowViewStateService.ViewState>
+                                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                            </scg:Dictionary>
+                                                          </sap:WorkflowViewStateService.ViewState>
+                                                        </uix:NKeyboardShortcuts>
+                                                        <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="416,126.4" sap2010:WorkflowViewState.IdRef="Delay_9" />
+                                                        <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,303.2" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_4" InteractionMode="HardwareEvents" ScopeIdentifier="43713d13-2b6e-4266-a170-07fcf07e9bb5" Shortcuts="[d(hk)][k(Enter)][u(hk)]" Version="V5" />
+                                                      </Sequence>
+                                                      <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="486.4,126.4" sap2010:WorkflowViewState.IdRef="Delay_10">
+                                                        <sap:WorkflowViewStateService.ViewState>
+                                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                          </scg:Dictionary>
+                                                        </sap:WorkflowViewStateService.ViewState>
+                                                      </Delay>
+                                                      <Assign sap:VirtualizedContainerService.HintSize="486.4,178.4" sap2010:WorkflowViewState.IdRef="Assign_10">
+                                                        <Assign.To>
+                                                          <OutArgument x:TypeArguments="x:Int32">[gizlisayac]</OutArgument>
+                                                        </Assign.To>
+                                                        <Assign.Value>
+                                                          <InArgument x:TypeArguments="x:Int32">1</InArgument>
+                                                        </Assign.Value>
+                                                      </Assign>
+                                                      <uix:NCheckState DisplayName="Check App State 'Farklı Kaydet(1)'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="486.4,2806.4" sap2010:WorkflowViewState.IdRef="NCheckState_1" IsLoose="True" Version="V5">
+                                                        <uix:NCheckState.IfExists>
+                                                          <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="449.6,2232.8" sap2010:WorkflowViewState.IdRef="Sequence_19">
+                                                            <Sequence.Variables>
+                                                              <Variable x:TypeArguments="x:String" Name="DosyaAdı" />
+                                                            </Sequence.Variables>
+                                                            <sap:WorkflowViewStateService.ViewState>
+                                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                              </scg:Dictionary>
+                                                            </sap:WorkflowViewStateService.ViewState>
+                                                            <uix:NGetText DisplayName="Get Text 'Dosya adı'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,197.6" sap2010:WorkflowViewState.IdRef="NGetText_16" ScopeIdentifier="43713d13-2b6e-4266-a170-07fcf07e9bb5" TextString="[DosyaAdı]" Version="V5">
+                                                              <uix:NGetText.Target>
+                                                                <uix:TargetAnchorable BrowserURL="linkedin.com/jobs/view/4405324508" CVScreenId="ad4b8ed9-1e9f-4c6f-95e0-28d19f04c759" ContentHash="2lxSSEwA0k6jMiQL1f7SVg" CvElementArea="165, 400, 777, 29" CvType="InputBox" DesignTimeRectangle="169, 405, 752, 22" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd aaname='Gezgin Bölmesi' cls='DirectUIHWND' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd aaname='Dosya adı:' cls='ComboBox' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd ctrlid='1001' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;" Guid="d3756b9b-eedb-4fc5-8252-943882bb2782" InformativeScreenshot="ed4ca0c7ae56168993b92de57313db7f.jpg" IsResponsive="True" Reference="7VZTF7brdUePJe1ah2G08w/y79XwFbyXUSkzuMotatTrw" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Farklı Kaydet' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                                                  <uix:TargetAnchorable.Anchors>
+                                                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                                                      <uix:Target CVScreenId="ad4b8ed9-1e9f-4c6f-95e0-28d19f04c759" CvTextArea="89, 407, 71, 18" CvTextArgument="Dosya ad:" CvType="Text" DesignTimeRectangle="22, 402, 144, 28" ElementType="Text" FuzzySelectorArgument="&lt;wnd aaname='Gezgin Bölmesi' cls='DirectUIHWND' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;ctrl name='Gezgin Bölmesi' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Klasör Düzeni Bölmesi' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Ayrıntılar Bölmesi' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Dosya adı:' role='text' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Dosya adı:' /&gt;" Guid="0dcd4ef8-3eec-416b-98c7-a008f6999c63" SearchSteps="FuzzySelector, CV" />
+                                                                    </scg:List>
+                                                                  </uix:TargetAnchorable.Anchors>
+                                                                </uix:TargetAnchorable>
+                                                              </uix:NGetText.Target>
+                                                            </uix:NGetText>
+                                                            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="[UiPath.UIAutomationNext.Enums.NTypeByClipboardMode.Always]" ContinueOnError="True" DisplayName="Type Into 'Dosya adı'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,300.8" sap2010:WorkflowViewState.IdRef="NTypeInto_4" InteractionMode="HardwareEvents" ScopeIdentifier="43713d13-2b6e-4266-a170-07fcf07e9bb5" Text="[DosyaAdı.Replace(&quot;/&quot;, &quot;-&quot;).Replace(&quot;\\&quot;, &quot;-&quot;).Replace(&quot;:&quot;, &quot;&quot;)]" Version="V5">
+                                                              <uix:NTypeInto.Target>
+                                                                <uix:TargetAnchorable BrowserURL="linkedin.com/jobs/view/4382766300" CVScreenId="bed38613-96fc-4562-904d-95f0150c237c" ContentHash="8pgWm8KvfUCZL3W8JR-dNA" CvElementArea="164, 400, 779, 29" CvType="InputBox" DesignTimeRectangle="166, 402, 779, 28" ElementType="DropDown" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd aaname='Gezgin Bölmesi' cls='DirectUIHWND' /&gt;&lt;wnd aaname='Dosya adı:' cls='ComboBox' /&gt;" Guid="39633d85-ceee-474a-9218-b995413728ed" InformativeScreenshot="c393bd9155538064399b635e996a3167.jpg" Reference="7VZTF7brdUePJe1ah2G08w/xr3WjB7ZMU-iM133e-K1IA" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Farklı Kaydet' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                                                  <uix:TargetAnchorable.Anchors>
+                                                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                                      <uix:Target CVScreenId="bed38613-96fc-4562-904d-95f0150c237c" CvTextArea="89, 407, 72, 18" CvTextArgument="Dosya ad:" CvType="Text" DesignTimeRectangle="22, 402, 144, 28" ElementType="Text" FuzzySelectorArgument="&lt;wnd aaname='Gezgin Bölmesi' cls='DirectUIHWND' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;ctrl name='Gezgin Bölmesi' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Klasör Düzeni Bölmesi' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Ayrıntılar Bölmesi' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Dosya adı:' role='text' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Dosya adı:' /&gt;" Guid="8d447a02-f7d2-4613-acd1-7692391f190f" SearchSteps="FuzzySelector, CV" />
+                                                                    </scg:List>
+                                                                  </uix:TargetAnchorable.Anchors>
+                                                                </uix:TargetAnchorable>
+                                                              </uix:NTypeInto.Target>
+                                                              <uix:NTypeInto.VerifyOptions>
+                                                                <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                                                                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                                                    <InArgument x:TypeArguments="x:Boolean" />
+                                                                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                                                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                                                    <InArgument x:TypeArguments="x:Double" />
+                                                                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                                                </uix:VerifyExecutionTypeIntoOptions>
+                                                              </uix:NTypeInto.VerifyOptions>
+                                                              <sap:WorkflowViewStateService.ViewState>
+                                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                                </scg:Dictionary>
+                                                              </sap:WorkflowViewStateService.ViewState>
+                                                            </uix:NTypeInto>
+                                                            <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="416,126.4" sap2010:WorkflowViewState.IdRef="Delay_11" />
+                                                            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Hızlı Erişim Başlangıcı…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,248.8" sap2010:WorkflowViewState.IdRef="NClick_5" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="ebf386ab-e559-4a42-b960-9327d420a36e" Version="V5">
+                                                              <uix:NClick.Target>
+                                                                <uix:TargetAnchorable BrowserURL="linkedin.com/jobs/view/4382766300" CVScreenId="cca55164-3880-4797-805b-fbdf90883e22" ContentHash="8pT6kL1W4kymEI4FMKCRTg" CvTextArea="75, 321, 63, 16" CvTextArgument="Masaüstü" CvType="Text" DesignTimeRectangle="75, 222, 66, 40" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd aaname='Gezgin Bölmesi' cls='DirectUIHWND' /&gt;&lt;wnd aaname='Ana Bilgisayarı Denetle' cls='NamespaceTreeControl' title='Ad Alanı Ağaç Denetimi' /&gt;&lt;wnd ctrlid='100' title='Gezinti Bölmesi' /&gt;&lt;ctrl name='Hızlı Erişim Başlangıcı: Masaüstü (sabitlenmiş)' role='outline item' /&gt;" Guid="e6ce8dea-39e9-4ca6-a17f-e84a249aaa5a" InformativeScreenshot="4d5c09f0e6e42b1f722929b6b618d8d5.jpg" Reference="7VZTF7brdUePJe1ah2G08w/QoRNimelNUmbIXMIgurnFA" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Farklı Kaydet' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                                                  <uix:TargetAnchorable.Anchors>
+                                                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                                      <uix:Target CVScreenId="cca55164-3880-4797-805b-fbdf90883e22" CvElementArea="49, 318, 25, 22" CvType="Icon" DesignTimeRectangle="47, 228, 29, 26" ElementType="Icon" Guid="0cb74c46-0773-4199-b071-41908db3c55b" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAB0AAAAaCAYAAABLlle3AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAP1SURBVEhL7ZTbU5R1GMedqclgAJGjgBzX5SgoEBSpjVONTTb5J2Qeu2smzUMYggbmAWWUxDOFICgCBUQGJsph2V0WdlmW3eUMQVAok3/Cp/m97y40ve8FNzhd+Jt5bvbi+5nv532eXRESEsKLnhX//eFFzEvoss7/B7ojP5+T88858ew5eXN/kzc7z/GZeXKmnpIz9Yxj43Nkj82RPfqUr4bnODr0F0ecf3LYPsth2yyHrDN8aZ7mYM802w7kKvJVoTtn5tgyPsOm0RmynFNk2ad40/Y7meYJMnonSO8eJ00/xsbOUTa0jZDyeIT1D4dI/NVJ4i9OEhodxP1kJ7ZugO3Nw4p8VejmsRneHv4D98vsmyTDPEm6aZw0wzipujE2tI+Q8mSE5IeDJLUMkvjAScLPDuLrHcTW2tDWDLDuno2YO32KfFVo1uA0b9mnFqAClm4cJ7VLbpfSNkJy67Dc7oGDxCYn8fUDxP1oR3u/H81dK5qqfqIrrESVLREqqeybJLGigYTyBtIMLpWi3eMRkn8bYn3LEIlNDhIanbLKGhva+zY0d/uJuWMl+nYfkd9biLhlVuSrQjPME1I799vYMUrKk2GSHw0tqmy0E9/gWGgnVGoq+4kutxL5g4WIm72E3zATVmJS5KtCxaIIle4nYEJlUvMgCU2Li6KtHZDbVfUTU2ElusxCZKncbu21XsJKeggpXiI0VSer1F6tRVNSI8GEyvgGu7wodS5YpZWYSivR5UKlWYKFXxcwE6GXTYRcMhF8wajIV4VKW/lomKRmcQIOqV2ce1HEt6u2ESNU3rYQVWYhotRC+I1ewq6YCBOwi0aCi4wEFRoIPGtQ5KtC3Sr/fXMSzN3OvSilZiJuLqoM/U4Auwk+byDonIHA03r8CroU+apQ983F1csHLoCaKqHS1U4syi2LpHLtlV5Ci7sllWuKugk6pyfwjB7/U134faNjdV6HIl8VGl9vX1C5rloAba6bkxdFgl11LcpFI2uKDASfNxJ4pouAUzr8C7pYfaIT39xOVn3drshXhcbW2dFWiyN33ZyAiZsTZ3DdLLdzq7xglFQGnNbjn6+T2vnmdbIqpwOf7Ha8j7Yp8lWhmnsC1ifdnKzSLN2c1O5yDyGXumWVhUYCz+rxL9Dhny/a6fA93onPMRnmdagNzwOtinxVqGgX5fpHkVReE826CS02ESxUFsqLEvCtAHbhd1KHb27HYrsjbXgebMXzi1Y8Pl8iNOCNrfjs+Ayfj/fj/dF+vLfvw+vDfXh9sBfPbXvxfH8PHu/twePd3by+dTcr39nFyi27eG3zp1S16Hk1aydVzXpeyfwEn7hNinxV6HLPS+iyzj8L83QTFkvhhwAAAABJRU5ErkJggg==" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                                                                    </scg:List>
+                                                                  </uix:TargetAnchorable.Anchors>
+                                                                </uix:TargetAnchorable>
+                                                              </uix:NClick.Target>
+                                                              <sap:WorkflowViewStateService.ViewState>
+                                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                                </scg:Dictionary>
+                                                              </sap:WorkflowViewStateService.ViewState>
+                                                            </uix:NClick>
+                                                            <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="416,126.4" sap2010:WorkflowViewState.IdRef="Delay_12" />
+                                                            <uix:NClick ActivateBefore="True" ClickType="[UiPath.UIAutomationNext.Enums.NClickType.Double]" DisplayName="Click 'PDF'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,248.8" sap2010:WorkflowViewState.IdRef="NClick_6" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="43713d13-2b6e-4266-a170-07fcf07e9bb5" Version="V5">
+                                                              <uix:NClick.Target>
+                                                                <uix:TargetAnchorable BrowserURL="linkedin.com/jobs/view/4373762817" CVScreenId="62207b0a-8cc2-44bb-b4c9-778cea72fa55" ContentHash="pONj2uQcVUWf54nAjXDiKQ" CvTextArea="254, 190, 30, 15" CvTextArgument="RPA" CvType="Text" DesignTimeRectangle="255, 186, 547, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd aaname='Gezgin Bölmesi' cls='DirectUIHWND' /&gt;&lt;wnd ctrlid='1121' title='ShellView' /&gt;&lt;wnd aaname='Öğe Görünümü' cls='DirectUIHWND' /&gt;&lt;ctrl name='Öğe Görünümü' role='list' /&gt;&lt;ctrl automationid='0' /&gt;&lt;ctrl automationid='System.ItemNameDisplay' /&gt;" Guid="1edc843f-d66b-42db-a29f-8231ba36de13" InformativeScreenshot="4e4ecf8025079da9eadc4f247579f833.jpg" Reference="7VZTF7brdUePJe1ah2G08w/Np0a3HdAgkqFClSeUhF2yQ" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Farklı Kaydet' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                                                  <uix:TargetAnchorable.Anchors>
+                                                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                                      <uix:Target CVScreenId="62207b0a-8cc2-44bb-b4c9-778cea72fa55" CvTextArea="254, 190, 664, 15" CvTextArgument="RPA 20.04.2026 08:40" CvType="Text" DesignTimeRectangle="227, 182, 1000, 31" ElementType="ListItem" FuzzySelectorArgument="&lt;wnd aaname='Gezgin Bölmesi' cls='DirectUIHWND' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd ctrlid='1121' title='ShellView' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' /&gt;&lt;wnd aaname='Öğe Görünümü' cls='DirectUIHWND' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;ctrl name='Öğe Görünümü' role='list' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl automationid='0' role='list item' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='RPA' /&gt;" Guid="648904b2-e9cb-487e-ad15-3e2b40a6d535" SearchSteps="FuzzySelector, CV" />
+                                                                    </scg:List>
+                                                                  </uix:TargetAnchorable.Anchors>
+                                                                </uix:TargetAnchorable>
+                                                              </uix:NClick.Target>
+                                                              <sap:WorkflowViewStateService.ViewState>
+                                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                                </scg:Dictionary>
+                                                              </sap:WorkflowViewStateService.ViewState>
+                                                            </uix:NClick>
+                                                            <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="416,126.4" sap2010:WorkflowViewState.IdRef="Delay_13" />
+                                                            <uix:NClick ActivateBefore="True" ClickType="[UiPath.UIAutomationNext.Enums.NClickType.Double]" DisplayName="Click 'PDF'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,248.8" sap2010:WorkflowViewState.IdRef="NClick_7" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="43713d13-2b6e-4266-a170-07fcf07e9bb5" Version="V5">
+                                                              <uix:NClick.Target>
+                                                                <uix:TargetAnchorable BrowserURL="linkedin.com/jobs/search" CVScreenId="6e04a271-55dc-4bc4-bfeb-49c23059b8fe" ContentHash="Ii_rnDZooEW5GNwEXDQ1Zg" CvTextArea="254, 375, 30, 15" CvTextArgument="PDF" CvType="Text" DesignTimeRectangle="255, 371, 294, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd aaname='Gezgin Bölmesi' cls='DirectUIHWND' /&gt;&lt;wnd ctrlid='1121' title='ShellView' /&gt;&lt;wnd aaname='Öğe Görünümü' cls='DirectUIHWND' /&gt;&lt;ctrl name='Öğe Görünümü' role='list' /&gt;&lt;ctrl automationid='5' /&gt;&lt;ctrl automationid='System.ItemNameDisplay' /&gt;" Guid="76570c83-aa5e-4117-b8bd-c4a2b4f77abe" InformativeScreenshot="7c4d2632cb5669c9ccf6122fd3278f32.jpg" Reference="7VZTF7brdUePJe1ah2G08w/JwO27hkDHEWT-mz56h5qFQ" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Farklı Kaydet' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                                                  <uix:TargetAnchorable.Anchors>
+                                                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                                      <uix:Target CVScreenId="6e04a271-55dc-4bc4-bfeb-49c23059b8fe" CvTextArea="254, 375, 573, 15" CvTextArgument="PDF 10.04.2026 11:23 Dosya klasörü" CvType="Text" DesignTimeRectangle="227, 367, 747, 31" ElementType="ListItem" FuzzySelectorArgument="&lt;wnd aaname='Gezgin Bölmesi' cls='DirectUIHWND' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd ctrlid='1121' title='ShellView' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' /&gt;&lt;wnd aaname='Öğe Görünümü' cls='DirectUIHWND' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;ctrl name='Öğe Görünümü' role='list' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl automationid='5' role='list item' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='PDF' /&gt;" Guid="a7e805d6-6ce0-4d8e-9396-7e5ed499162d" SearchSteps="FuzzySelector, CV" />
+                                                                    </scg:List>
+                                                                  </uix:TargetAnchorable.Anchors>
+                                                                </uix:TargetAnchorable>
+                                                              </uix:NClick.Target>
+                                                            </uix:NClick>
+                                                            <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="416,126.4" sap2010:WorkflowViewState.IdRef="Delay_14" />
+                                                            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click '&amp;Kaydet(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,248.8" sap2010:WorkflowViewState.IdRef="NClick_8" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="ebf386ab-e559-4a42-b960-9327d420a36e" Version="V5">
+                                                              <uix:NClick.Target>
+                                                                <uix:TargetAnchorable BrowserURL="linkedin.com/jobs/view/4379347259" CVScreenId="b4308d61-687a-429e-ab70-c81f1ad2a866" ContentHash="8UleNqkQ6k2d9MMx_E8NXQ" CvElementArea="693, 535, 112, 34" CvTextArea="724, 545, 50, 17" CvTextArgument="Kaydet" CvType="Button" DesignTimeRectangle="695, 537, 110, 33" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Kaydet' /&gt;" Guid="8336d540-30c4-4249-9621-4aea7cb6585c" InformativeScreenshot="cf1161eb3917596a3e68b877b4c55995.jpg" Reference="7VZTF7brdUePJe1ah2G08w/B90wsqEYVUaW0O1qJ9bwgg" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Farklı Kaydet' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                                                  <uix:TargetAnchorable.Anchors>
+                                                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                                      <uix:Target CVScreenId="b4308d61-687a-429e-ab70-c81f1ad2a866" CvElementArea="818, 535, 111, 34" CvTextArea="858, 542, 32, 20" CvTextArgument="İptal" CvType="Button" DesignTimeRectangle="820, 537, 110, 33" ElementType="Button" FuzzySelectorArgument="&lt;wnd ctrlid='2' title='İptal' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='İptal' /&gt;" Guid="c736cc36-c87f-4aea-bf46-74d4751ff91f" SearchSteps="FuzzySelector, CV" />
+                                                                    </scg:List>
+                                                                  </uix:TargetAnchorable.Anchors>
+                                                                </uix:TargetAnchorable>
+                                                              </uix:NClick.Target>
+                                                              <sap:WorkflowViewStateService.ViewState>
+                                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                                </scg:Dictionary>
+                                                              </sap:WorkflowViewStateService.ViewState>
+                                                            </uix:NClick>
+                                                            <Assign sap:VirtualizedContainerService.HintSize="416,169.6" sap2010:WorkflowViewState.IdRef="Assign_6">
+                                                              <Assign.To>
+                                                                <OutArgument x:TypeArguments="x:Int32">[uygunSayac]</OutArgument>
+                                                              </Assign.To>
+                                                              <Assign.Value>
+                                                                <InArgument x:TypeArguments="x:Int32">[uygunSayac+1]</InArgument>
+                                                              </Assign.Value>
+                                                              <sap:WorkflowViewStateService.ViewState>
+                                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                                </scg:Dictionary>
+                                                              </sap:WorkflowViewStateService.ViewState>
+                                                            </Assign>
+                                                          </Sequence>
+                                                        </uix:NCheckState.IfExists>
+                                                        <uix:NCheckState.IfNotExists>
+                                                          <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="449.6,233.6" sap2010:WorkflowViewState.IdRef="Sequence_20">
+                                                            <sap:WorkflowViewStateService.ViewState>
+                                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                              </scg:Dictionary>
+                                                            </sap:WorkflowViewStateService.ViewState>
+                                                            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,169.6" sap2010:WorkflowViewState.IdRef="LogMessage_21" Level="Warn" Message="[&quot;Farklı kaydetme menüsü bulunamadı.&quot;]">
+                                                              <sap:WorkflowViewStateService.ViewState>
+                                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                                </scg:Dictionary>
+                                                              </sap:WorkflowViewStateService.ViewState>
+                                                            </ui:LogMessage>
+                                                          </Sequence>
+                                                        </uix:NCheckState.IfNotExists>
+                                                        <uix:NCheckState.Target>
+                                                          <uix:TargetAnchorable ContentHash="kKE7KXam9Uu8g-EWtzfdOg" DesignTimeRectangle="0, 0, 960, 600" ElementVisibilityArgument="Interactive" Guid="56f0f5e9-0f95-4dee-8fbd-5161e1c26ff1" InformativeScreenshot="4052072ee68b95b45762a971a6ad3c99.jpg" Reference="7VZTF7brdUePJe1ah2G08w/oO-IdCLurkiqk4ag_tgjag" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Farklı Kaydet' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                        </uix:NCheckState.Target>
+                                                        <sap:WorkflowViewStateService.ViewState>
+                                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                          </scg:Dictionary>
+                                                        </sap:WorkflowViewStateService.ViewState>
+                                                      </uix:NCheckState>
+                                                    </Sequence>
+                                                  </ActivityAction>
+                                                </uix:NApplicationCard.Body>
+                                                <uix:NApplicationCard.OCREngine>
+                                                  <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                                                    <ActivityFunc.Argument>
+                                                      <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                                                    </ActivityFunc.Argument>
+                                                  </ActivityFunc>
+                                                </uix:NApplicationCard.OCREngine>
+                                                <uix:NApplicationCard.TargetApp>
+                                                  <uix:TargetApp Area="-9, -9, 1938, 1158" BrowserType="Chrome" ContentHash="ex7Xo8wsU0m8m6ZWtzQsBQ" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAwfSURBVFhHtZgJVNVVHsfJFCEgJRk35IEgT3g77+WC8DYCRQUtbapppk5W47SfOtWZIkybOjNzKsEFFBEUt2ayZWoqp5R9rTw6rdOKiSwPk0UEBO79/35nzu/e/3s8KOfYNHPP+Zzv7/7+97378f6fD/gHBPyXo3ZRYlin23pnp9u2s9Ntazjrtp3tdNmUTrfgrMdtO9Hpsu5ud1tv/GBRYuT41//PhzE0eOJtsyNi211J6866bUc6XdahTpcNO11WkGlDj9+cao/LCh6XlXLY40w66nFa7rp91jS9OTR48vj3/1njhunh+lan5aGz7mvrOl3W4U6XjTYGn5BTSKDHaQWPM0lIdcgedLiSRN3hTAKZ1s86nOanr58erh+/z08e9qmhQXlazS1fp5qr6MRoYxJSTwW9Mh4nSQiA8EihsTgs0O5IwnaHRdRfLjHWvqjV3E57jN/3soY+JDj8o2TTsx6ntc3jtCpy4yQhpZ6IVwg7HD7AK+Lr2X1iQHLtdgG02y1Ku8PScXyhLlcXEnz1+P3/47hqwoRAjzOpVAj4bSg2kW8+uqHcVPbsFmizW1AF2u1maLOboT3VDG2pZvRmm0xRt6aaoTXVXEp7jvf40aEPDQ7vsFtKfacwegL+IkKgzW5GQapFFZDpL9HqrVPM2JZihtYUE7ammKDVrz5DucRYSndtvM+YYQ8PDTq5yPAHVcR3Kl4piZDynoDvREZFTKKmjUVfSvggmR+wRAAnFiT+wX71VZf+TG7WRt3eZrd4xK0gsdHbIE7Fm+IkpJSUkULYmiLFRtMErUuM4oTkKXlljHBmiZESzySrKWpD2wuxs28Z7yXGqoiphn8lG2rGnc6ogE/Cxw9Ox3dCPhEp0yJRRQzQkmwEEqNeC6XAQCifLkisyZ42xTBGLjh26uS1W5ZvqLxhIZxRb88ZVYCOXm5Kb67OKekk0xaC53e/wf5/vIUj3zUjcI4ICuJQByqdryP/fD3yD1KQv29D3pQE/P0kENmUhLzJSj3ZF2lR55Yh5bjlIVti8ESf4LS0GP2C/as/e+5RN37lMvvdhrG3w/svbsu0w7nHH8Dhb79GGowD9gwo2N4j6R1UcISBuAa9HyD/4mFUjjuBv28B3mQGKSOQ80Yz8iYzMtEzA2sy161fc02sT9Cyf/XdloPXQ9quLDyydoEQOZMsb4v3FpxJFrcGW7PT4PyBPcDP9yJXED9uYfhS4xBuen0AH9jXjw/s78dn3xzA0uqLeOI7JtYgO49K+17gJ9KBN5mQhFijScgoTSbgjSYxlz0jzYeVD0zrfIJJB1cftRxcDZaDq/GBjenq58EILYtJyoCnJdC6LAXPHygFpf8C9g4oWHD0It5U0Icpz/Wi7emxLN7Uizdu7xNraC3yC6i07QH+oR15oxF5owFYo0EkbzSgWiNv1Ktz/REhl/h8RqT5wKphEjQfWI3Xlq3CvXckw+nFehWDzGQDnn3sfnFy5wcBHznUj8nPSBkrsUHiFaQeJa155NCAkATWi/yLB1UpPbBGvSokEnkDpQ54k44Eh5oPRYYFWA5mrzXty0bTvlVIad6/ClN3ZcMnDiN8t0hH4KlFOmxx2WDwwybkCuD2Y4O4eFMPJm24PBZu6sFtRwfFa2Hga1TevxZ5QyKoqHUCMlFTqtQl3Blg3pddYiwjwWyQotloLsuCP96fit8u1sGphTokPPfeIT709Llas7UPLbk9kg1qXgr1+o3bz+NHLUy8h/LJrUJEheSAN8xHNgqw+vnI6rRFJHjSWJaFxrIsIFFvnb41E95abYVTCxIJ7HvjFRzhgMVVF/HajXJT809g8TM9eLBhSJyicvZNJCFeryXAD2QNWuANWmBU12sbAoz7sgaMe7OQMOxdKbNsJZhLV8Bjj9nhkxQdNC9IRO7pwN4BwI2v96Mpt/sHmMfVXjHTU6O93Ff7sadfQRhsRlYfj9zHPAL8Enh9HLK6uLMBqhgY9qxEP8Q8pTATDq+xQrNtPoCiYFu3gveUXUDjU90C2thbi7lf/WO99Xv6sLVbQQROmwt4fZyQkcQCr4uVvbpYuq4EGPauVHR7VoC+dAXqSlegyJLlotaVroDfPuXAkyk6oJ8S9Oa0iSGnCw053Wh4qns0vdBcQGvUdSrr9/aJfyT9tGF1c4HXzQVKVjcXuSBGJKuLAVYXQ4kB+j0rv9eVLgchVLJcipKgBEy7MqHsl1Yc+e5bcXtyXrmA+pwu1Od0qzmeS/W7cMNr/eJjAkNtyGpjkNdGI6uNBlYbTXJAc9Gro56G5gMBupIVjYkly1GwOxModbtpnkkA9Zb/OQ1bKt9GpgDur7+Ito1dqMvpRl0O5eVh3tCFRZWD4j+a0vEXZLUa5LUakZIo4BK/WnOCBIsSdwsZKUi1SsLuZZCwO1Owcff94ivi5GmG2Vt6MTGnS6B7UgokPnlp6HpWfi8ePzUiv2Y+vglY7Rwhw0XOQVYzR9SUKsCqI0sCEooz75IiyyCheBkkFi/DhOJMFaqpnwm20lX4Vfcp8TWR/94gmnK7MOFJL+d8MqM9CfVobd67/fKLurceeV08sJpIAnltJBCirpkNrGY2Ui2onrUmIPH5RWHzdy0dmr9rKc7ftRR8FNF8GfVkv3gp3PPu09g71Ic9A4D37etDY+45nP/EOJ7sGjMnufv202sUvDh0Hkc+vUNI8JpZwGtmAqueiUytqcdqZiKrngm8euZw86EI+Qe/dtfSd7RFS1GSAaO1fy8DFu5di8X/fBn7hvvFhnnvDuDyzT2ozzmH2ifGYtlwDrPye3DzuwNi7cBwP3Y2F+FQvU5KVc8AFWQ1M8AHzatnIK+ecdT320xsQdo6bVHGcHxRBsTvzADtzgwptjMD4wm/fur+X2HxyZex92Kf+FXqw+YRLCwfwJxXL+CdJb24rqQXf3/4ApbVDuLJ0yNiDa098tkB/KRqMQwLgekEqKnyCy/Aq6ejUjnjbp9gWMrs2PiijFqSiN9BUukQvyOdEueJXjrM25FOkki5oHQNrj+SCw2tJ8SHfpjJX1hbuzme6ebY3a+IX2JpfNnVjPceyYVnXnPD+Uo6IZKIAF4d4a2RVUVIuaoI5FURwKsiPl2fHTT65CEwKmzi3K3uB+ftTB+atyMd5xUKIZy34zq/WkqLeWE6xu/IAOOuLLz1jUfx5c/fwW+6W5ArXPBN92n825fH8KbXHkRjcRamFjuh9egsYFXTCKTk1b5azEfra3C4cuoG6/wrxz6/CbHN0Me86KiOK7hOiSu8DuIKSE4SV5iGNFcR1/wS4wrEdZCZBrEFaVSL6/GFbig4nIi8Khx41TXAqsKRoLmoK8OBVVJvqqi7355Sc3PapB9/bhPx64RbYgvS2mO3pyGhbihQeyBS3ZxS4vZex9gCt1yjrl1VshjOHZuGvGoqAYyoFDVJUS3mrHIK4dn9ePBt4718IyhhapDmuSXPzt1OmwhQkoax29wEzN3mRnldlfDvUW5Tr21zo6HQAZV/nwOscgqBrGoKsKqrgVUKkIsMQxVoORyWe531ykv/4U4jMDI0PHZb2h7aSGw8Bpe3J3PrmOu+9TFinQse3meCC+VeoTAvyCooQ0EmyYUiKw/bY46bcJkPkQInBM7d5iqdu9UlpGK2usSm6sZSYKsbRV+9Jvq0XvYgdUcyfPjWDBypIJFQZJRCStRyXhECrDIEWUVIaWhQwOU9PPKOSbNDrp6zKTk3Ot/ZEb3FCSroV48lX1wT1+dttcMLh+JxoJwkrkJWcZWawcgrgoGVByMrD+K8Iqjt9MtBz5rirrhm/P6XNSZrp06edrP2ds2fUmqj852g2eJEzRaHlMmndIBG4ERNngOpH7PFgVlFVjj+VgQJASsPIhmSEjWvoHry8Lk3JlcXPzbx5nTbFT//cXCIdbo+Os/5tCbf+ZkmzwEk482ozXaIIkmq8+yo3ZKKRX+NxoFjJDQZBcdEAisPHGblgXW8IuShm9wTxj5/+bkjMCp0cmjyLL0mz3G3Js9xNGqzY9gn6CXPjhmFNux6j25hILBjgWpOGmLlge/wiuB167Mmxtq0V44+d/l/jcjcRZHR+c4bo/LsJVGb7Sc1eY7BqM12fOPVmcAqJn3Pyic18vLAIlZ55Z2nXgoLG//6yx3/Bqy2rmkU7a7qAAAAAElFTkSuQmCC" InformativeScreenshot="c4a9acd3484f3574e940cca2bbd4f083.jpg" Reference="7VZTF7brdUePJe1ah2G08w/moq2mMXpn0e56b_ARMHgZw" Selector="&lt;html app='chrome.exe' title='*' idx='2' /&gt;" Url="https://www.linkedin.com/jobs/view/*" Version="V2">
+                                                    <uix:TargetApp.Arguments>
+                                                      <InArgument x:TypeArguments="x:String" />
+                                                    </uix:TargetApp.Arguments>
+                                                    <uix:TargetApp.WorkingDirectory>
+                                                      <InArgument x:TypeArguments="x:String" />
+                                                    </uix:TargetApp.WorkingDirectory>
+                                                  </uix:TargetApp>
+                                                </uix:NApplicationCard.TargetApp>
+                                                <sap:WorkflowViewStateService.ViewState>
+                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                  </scg:Dictionary>
+                                                </sap:WorkflowViewStateService.ViewState>
+                                              </uix:NApplicationCard>
+                                            </TryCatch.Try>
+                                            <TryCatch.Catches>
+                                              <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+                                                <ActivityAction x:TypeArguments="s:Exception">
+                                                  <ActivityAction.Argument>
+                                                    <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                                                  </ActivityAction.Argument>
+                                                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="521.6,233.6" sap2010:WorkflowViewState.IdRef="Sequence_31">
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="488,169.6" sap2010:WorkflowViewState.IdRef="LogMessage_27" Level="Warn" Message="[&quot;2.sekme hatası.&quot; +exception.Message]" />
+                                                  </Sequence>
+                                                </ActivityAction>
+                                              </Catch>
+                                            </TryCatch.Catches>
+                                            <TryCatch.Finally>
+                                              <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="521.6,316" sap2010:WorkflowViewState.IdRef="Sequence_32">
+                                                <sap:WorkflowViewStateService.ViewState>
+                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                  </scg:Dictionary>
+                                                </sap:WorkflowViewStateService.ViewState>
+                                                <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="488,252" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_5" InteractionMode="HardwareEvents" ScopeIdentifier="ebf386ab-e559-4a42-b960-9327d420a36e" Shortcuts="[d(hk)][d(ctrl)]w[u(ctrl)][u(hk)]" Version="V5">
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                </uix:NKeyboardShortcuts>
+                                              </Sequence>
+                                            </TryCatch.Finally>
+                                          </TryCatch>
+                                          <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="523.2,117.6" sap2010:WorkflowViewState.IdRef="Delay_15">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </Delay>
+                                        </Sequence>
+                                      </If.Then>
+                                      <If.Else>
+                                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="556.8,233.6" sap2010:WorkflowViewState.IdRef="Sequence_22">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="523.2,169.6" sap2010:WorkflowViewState.IdRef="LogMessage_22" Message="[meslekSecimi.ToString + &quot; kelimesi ilan içerisinde bulunamadı. &quot;]">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </ui:LogMessage>
+                                        </Sequence>
+                                      </If.Else>
+                                    </If>
+                                  </Sequence>
+                                </TryCatch.Try>
+                                <TryCatch.Catches>
+                                  <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_2">
+                                    <ActivityAction x:TypeArguments="s:Exception">
+                                      <ActivityAction.Argument>
+                                        <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                                      </ActivityAction.Argument>
+                                      <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="592,233.6" sap2010:WorkflowViewState.IdRef="Sequence_30">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                        <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="558.4,169.6" sap2010:WorkflowViewState.IdRef="LogMessage_26" Level="Warn" Message="[&quot;İlan atlandı: &quot; +exception.Message]" />
+                                      </Sequence>
+                                    </ActivityAction>
+                                  </Catch>
+                                </TryCatch.Catches>
+                                <TryCatch.Finally>
+                                  <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="592,94.4" sap2010:WorkflowViewState.IdRef="Sequence_29">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                  </Sequence>
+                                </TryCatch.Finally>
+                              </TryCatch>
+                            </ActivityAction>
+                          </uix:NForEachUiElement.Body>
+                          <uix:NForEachUiElement.Target>
+                            <uix:TargetAnchorable BrowserURL="https://www.linkedin.com/jobs/search/?currentJobId=4401603412&amp;keywords=rpa" ContentHash="FrO0HBy6X0O8RP93WpDlPA" DesignTimeRectangle="255, -2859, 610, 3756" ElementType="List" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='main' tag='UL' /&gt;" Guid="eda47012-17c8-4529-8719-eb15a2e595cf" InformativeScreenshot="b68dfa289a35dfad1e93000f5b7b9c1f.jpg" Reference="7VZTF7brdUePJe1ah2G08w/ctKjfSsyKUycsGz1FRfuTw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*Bölgesindeki İş İlanları | LinkedIn' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NForEachUiElement.Target>
+                          <uix:NForEachUiElement.Variables>
+                            <Variable x:TypeArguments="ui:UiElement" Name="CurrentElement" />
+                            <Variable x:TypeArguments="x:String" Name="CurrentElement_Label" />
+                          </uix:NForEachUiElement.Variables>
+                          <uix:NForEachUiElement.VariablesMetadata>
+                            <scg:List x:TypeArguments="uuam:VariableMetadata" x:Key="Column0" Capacity="4">
+                              <uuam:VariableMetadata Name="CurrentElement" Type="ui:UiElement" />
+                              <uuam:VariableMetadata Name="CurrentElement_Label" Type="x:String" />
+                            </scg:List>
+                          </uix:NForEachUiElement.VariablesMetadata>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </uix:NForEachUiElement>
+                        <Assign sap:VirtualizedContainerService.HintSize="619.2,178.4" sap2010:WorkflowViewState.IdRef="Assign_7">
+                          <Assign.To>
+                            <OutArgument x:TypeArguments="x:Int32">[sayfaNo]</OutArgument>
+                          </Assign.To>
+                          <Assign.Value>
+                            <InArgument x:TypeArguments="x:Int32">[sayfaNo + 25]</InArgument>
+                          </Assign.Value>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Assign>
+                        <Assign sap:VirtualizedContainerService.HintSize="619.2,178.4" sap2010:WorkflowViewState.IdRef="Assign_8">
+                          <Assign.To>
+                            <OutArgument x:TypeArguments="x:String">[listeUrl]</OutArgument>
+                          </Assign.To>
+                          <Assign.Value>
+                            <InArgument x:TypeArguments="x:String">["https://www.linkedin.com/jobs/search/?keywords=" + meslekSecimi + "&amp;start=" + sayfaNo.ToString]</InArgument>
+                          </Assign.Value>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Assign>
+                        <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="619.2,126.4" sap2010:WorkflowViewState.IdRef="Delay_16" />
+                        <ui:RetryScope LogRetriedExceptions="{x:Null}" DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="619.2,1464.8" sap2010:WorkflowViewState.IdRef="RetryScope_1" NumberOfRetries="3" RetriedExceptionsLogLevel="Warn" RetryInterval="00:00:05">
+                          <ui:RetryScope.ActivityBody>
+                            <ActivityAction>
+                              <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="484.8,1263.2" sap2010:WorkflowViewState.IdRef="Sequence_37">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="451.2,1199.2" sap2010:WorkflowViewState.IdRef="TryCatch_4">
+                                  <TryCatch.Try>
+                                    <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="449.6,637.6" sap2010:WorkflowViewState.IdRef="Sequence_38">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'linkedin.comjobsview…(2)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,249.6" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="HardwareEvents" ScopeIdentifier="ebf386ab-e559-4a42-b960-9327d420a36e" Text="[listeUrl]" Version="V5">
+                                        <uix:NTypeInto.Target>
+                                          <uix:TargetAnchorable BrowserURL="linkedin.com/jobs/view/4382766300" CVScreenId="c718405b-44fb-47a0-beb2-e15b60ee3d23" ContentHash="hrtibgKPUEy6cggzU2Gfsw" DesignTimeRectangle="205, 73, 1497, 31" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='*' role='pane' /&gt;&lt;ctrl name='Adres ve arama çubuğu' role='editable text' /&gt;" Guid="53991506-e8ba-49e2-baa8-13599e4092f2" InformativeScreenshot="e2719f05e5e0e5623b633b2fdbeb7028.jpg" Reference="7VZTF7brdUePJe1ah2G08w/w1oYVnd1z0KBWdfcWOreLA" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+                                            <uix:TargetAnchorable.Anchors>
+                                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                <uix:Target CVScreenId="c718405b-44fb-47a0-beb2-e15b60ee3d23" CvElementArea="151, 65, 1597, 41" CvType="InputBox" DesignTimeRectangle="165, 73, 31, 31" ElementType="Button" FuzzySelectorArgument="&lt;ctrl name='RPA BUSİNESS DEVELOPER | Aile Holding | LinkedIn - Google Chrome' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Site bilgilerini görüntüle' role='menu button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Site bilgilerini görüntüle' /&gt;" Guid="fb7b8249-3374-4e5d-8503-eb1b18b26c42" SearchSteps="FuzzySelector, CV" />
+                                              </scg:List>
+                                            </uix:TargetAnchorable.Anchors>
+                                          </uix:TargetAnchorable>
+                                        </uix:NTypeInto.Target>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </uix:NTypeInto>
+                                      <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="[UiPath.UIAutomationNext.Enums.NClickMode.Single]" DisplayName="Keyboard Shortcuts 'linkedin.comjobssearc…(4)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,324" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_2" InteractionMode="HardwareEvents" ScopeIdentifier="ebf386ab-e559-4a42-b960-9327d420a36e" Shortcuts="[d(hk)][k(Enter)][u(hk)]" Version="V5">
+                                        <uix:NKeyboardShortcuts.Target>
+                                          <uix:TargetAnchorable BrowserURL="linkedin.com/jobs/search" CVScreenId="532a61f0-4da2-4dfa-a80a-aed2b9f566f4" ContentHash="TefyQR4BJEyrEPFyV_0JvQ" CvElementArea="158, 65, 1590, 42" CvType="InputBox" DesignTimeRectangle="158, 66, 1589, 43" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='*LinkedIn*Google Chrome' role='pane' /&gt;&lt;ctrl name='Adres ve arama çubuğu' role='editable text' /&gt;" Guid="6ee77501-7aba-4730-bd1e-edb567764469" InformativeScreenshot="0c55eb7e4adedbc2fe072746ba1f92d7.jpg" Reference="7VZTF7brdUePJe1ah2G08w/1oGczt4e3k-2rmhvI3MKYg" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='(4) rpa Bölgesindeki İş İlanları | LinkedIn - Google Chrome' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                            <uix:TargetAnchorable.Anchors>
+                                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                <uix:Target DesignTimeRectangle="105, 67, 43, 43" ElementType="Button" FuzzySelectorArgument="&lt;ctrl name='*rpa Bölgesindeki İş İlanları | LinkedIn - Google Chrome' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Yeniden Yükle' role='push button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Yeniden Yükle' /&gt;" Guid="c02d0bc1-e419-4af1-b22d-63e2af576f44" SearchSteps="FuzzySelector" />
+                                              </scg:List>
+                                            </uix:TargetAnchorable.Anchors>
+                                          </uix:TargetAnchorable>
+                                        </uix:NKeyboardShortcuts.Target>
+                                      </uix:NKeyboardShortcuts>
+                                    </Sequence>
+                                  </TryCatch.Try>
+                                  <TryCatch.Catches>
+                                    <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_4">
+                                      <ActivityAction x:TypeArguments="s:Exception">
+                                        <ActivityAction.Argument>
+                                          <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                                        </ActivityAction.Argument>
+                                        <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="449.6,294.4" sap2010:WorkflowViewState.IdRef="Sequence_35">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,178.4" sap2010:WorkflowViewState.IdRef="LogMessage_29" Level="Warn" Message="[&quot;Arama çubuğu bulunamadı: &quot; +exception.Message]" />
+                                          <Rethrow sap:VirtualizedContainerService.HintSize="416,52" sap2010:WorkflowViewState.IdRef="Rethrow_1" />
+                                        </Sequence>
+                                      </ActivityAction>
+                                    </Catch>
+                                  </TryCatch.Catches>
+                                  <TryCatch.Finally>
+                                    <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="449.6,94.4" sap2010:WorkflowViewState.IdRef="Sequence_36">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </Sequence>
+                                  </TryCatch.Finally>
+                                </TryCatch>
+                              </Sequence>
+                            </ActivityAction>
+                          </ui:RetryScope.ActivityBody>
+                          <ui:RetryScope.Condition>
+                            <ActivityFunc x:TypeArguments="x:Boolean" />
+                          </ui:RetryScope.Condition>
+                        </ui:RetryScope>
+                      </Sequence>
+                    </Sequence>
+                  </ui:InterruptibleWhile.Body>
+                  <ui:InterruptibleWhile.Condition>
+                    <VisualBasicValue x:TypeArguments="x:Boolean" DisplayName="Visual basic value" ExpressionText="sayfaNo&lt;100" sap2010:WorkflowViewState.IdRef="VisualBasicValue`1_1" />
+                  </ui:InterruptibleWhile.Condition>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </ui:InterruptibleWhile>
+              </Sequence>
+            </ActivityAction>
+          </uix:NApplicationCard.Body>
+          <uix:NApplicationCard.OCREngine>
+            <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+              <ActivityFunc.Argument>
+                <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+              </ActivityFunc.Argument>
+            </ActivityFunc>
+          </uix:NApplicationCard.OCREngine>
+          <uix:NApplicationCard.TargetApp>
+            <uix:TargetApp Area="-9, -9, 1938, 1158" BrowserType="Chrome" ContentHash="iJCOK0lLKEqWNwv3V48JiA" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAALZSURBVFhH7VffS1NhGD6zZduRujEpUAvCugm66KbLoKuulbooCNLO2S5aoZIGRUJU5kV3GVJ/gQVFNYRIaueI82dLCq2b1C2z0JmliVvNPfF821lzbnPYjnjhCw/nO+/3ve/7fN/7/eCVpI0gdkUjCmRFL5FVvcxkFMtO3SI79Hhwh0cqPN9hsat6lazqPlnVP5uMPlnVq7a4XlpsTo8kyapOFMc7sE7gRLnaCQJcGrJLDLIrOrad0wTYTuPkf8BYjJmeAAOW13lxsnVYYG99T75JZCbAQHvqe9DeN4WF8BIWwhG090+hvC6vJDIT4JKfaB3Gr1AEhrBNHfvSOFsLNjCBWP6NFEREGpgCpmVdUkAwEDceZ01wQ+YS3B63zWFsdgKEtUZDwVmPwNYaTTinnmngvwEjIPXbnV3YdaEbJa7uxNg0wbMToDM6ufxoFLfcfgG2qaPD43feodkdwM3nfjQ9GcehqwPYfdGLU20jeOCZxIv3M3APBXHb7ceR629QtDJ4dgI2Rcf+xj5MfA8lNiHb1FmrPSKwIfOLEVx7PIanvmmxX5IlCmBsehFn7n9AkcMkAr8jUXz7GUaU0TKIP7iIo81vYVuejvwQMCSyFEVgJgTf+HyMUEr/vVdfsMPZZQ6B8J8l3O2cwOGmQZTV9uBYyxD6R+eWjRkcm0u9SfNHwPNxFqW1XhTGHy2ejNNtI+L+MMQfDKGioVf4zjuBlo7AsuNmUzQcvDKArz/CK+xNIXDj2biY9T8COioa0tuvG4FM9psENgnkTGDfpV5xeUzOhgTYps5araHx4Sdx29Epv/wvTCGQyT4nAgSfVRqQNcE2dXyS+fIdiOv55StpPNWr2SeNyU7AmEkyDD1vu2R9avDV7DMRYJHAYiF1oFlgEcRiSJJYHlldnRa7qlXGO8jOTPhkVau01r222J1arD6UVY0okBWNrLg0a0XpqlC0nSyEWRBvCPkL503cP2RijC4AAAAASUVORK5CYII=" InformativeScreenshot="447f982a3f81bce906a94ace381bd538.jpg" Reference="7VZTF7brdUePJe1ah2G08w/8yrJ1axMS0GniOyN-bRySQ" Selector="&lt;html app='chrome.exe' title='*Akış |LinkedIn' /&gt;" Url="https://www.linkedin.com/feed/" Version="V2">
+              <uix:TargetApp.Arguments>
+                <InArgument x:TypeArguments="x:String" />
+              </uix:TargetApp.Arguments>
+              <uix:TargetApp.WorkingDirectory>
+                <InArgument x:TypeArguments="x:String" />
+              </uix:TargetApp.WorkingDirectory>
+            </uix:TargetApp>
+          </uix:NApplicationCard.TargetApp>
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        </uix:NApplicationCard>
+        <Sequence DisplayName="Excel Yazma" sap:VirtualizedContainerService.HintSize="723.2,619.2" sap2010:WorkflowViewState.IdRef="Sequence_14">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" DisplayName="Excel Process Scope" sap:VirtualizedContainerService.HintSize="486.4,536" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_1">
+            <ueab:ExcelProcessScopeX.Body>
+              <ActivityAction x:TypeArguments="ui:IExcelProcess">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="484.8,466.4" sap2010:WorkflowViewState.IdRef="Sequence_27">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ueab:ExcelApplicationCard ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="451.2,402.4" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" KeepExcelFileOpen="True" ResizeWindow="None" SensitivityOperation="None" WorkbookPath="C:\Users\enver.ekinci\Desktop\Kariyer Robotu.xlsx">
+                    <ueab:ExcelApplicationCard.Body>
+                      <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                        <ActivityAction.Argument>
+                          <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel" />
+                        </ActivityAction.Argument>
+                        <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="449.6,179.2" sap2010:WorkflowViewState.IdRef="Sequence_26">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <ui:ExcelWriteRange AddHeaders="True" DataTable="[SonucTablosu]" DisplayName="Write Range" sap:VirtualizedContainerService.HintSize="416,115.2" sap2010:WorkflowViewState.IdRef="ExcelWriteRange_1" SheetName="Sheet1" StartingCell="A1">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </ui:ExcelWriteRange>
+                        </Sequence>
+                      </ActivityAction>
+                    </ueab:ExcelApplicationCard.Body>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </ueab:ExcelApplicationCard>
+                </Sequence>
+              </ActivityAction>
+            </ueab:ExcelProcessScopeX.Body>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ueab:ExcelProcessScopeX>
+        </Sequence>
+      </Sequence>
+    </Sequence>
+  </Sequence>
+</Activity>

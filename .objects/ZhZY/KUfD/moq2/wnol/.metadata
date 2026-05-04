@@ -1,0 +1,17 @@
+﻿{
+  "Name": "61 yıl önce",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "wnolNTLqFE-R8vTy1Mn3tQ",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/wnolNTLqFE-R8vTy1Mn3tQ",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/moq2mMXpn0e56b_ARMHgZw",
+  "Created": "2026-04-29T05:55:52.5485768Z",
+  "Updated": "2026-04-29T07:40:13.5021016Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="zB5YXe_chkyZ3-xrc9joXw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/view/4398500692" CVScreenId="e34a206b-9974-4adf-9eab-94df1920254d" CvType="AnyWordGroup" DesignTimeRectangle="422, 282, 192, 30" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='workspace' tag='P' idx='2' /&gt;" Guid="b5b913fd-6416-4606-9b63-f77d2a5e441d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RPA Developer | Sanko Holding | LinkedIn' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e34a206b-9974-4adf-9eab-94df1920254d" CvTextArea="468, 247, 96, 18" CvTextArgument="Sanko Holding" CvType="Text" DesignTimeRectangle="470, 245, 93, 19" ElementType="Text" FullSelectorArgument="&lt;webctrl isleaf='1' parentid='workspace' idx='4' /&gt;" Guid="ef355f1b-471f-4d33-b5b7-191270b45f41" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="5da3b1e117608434303e8dbe8ddf3146.jpg" xmlns="">02J4wmi-TEUOnM1gf7Gogcw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

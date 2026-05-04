@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Control Systems Simulation and Calibra",
+  "Type": "Screen",
+  "Id": "5kAckBj4vUaJ_3VKfu-VPA",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/5kAckBj4vUaJ_3VKfu-VPA",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/KUfDyGhXbE63N0Fjst2l5A",
+  "Created": "2026-04-16T11:11:50.6853116Z",
+  "Updated": "2026-04-16T11:11:50.6853116Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

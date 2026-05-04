@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Dosya adı(1)",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "ulDCZa8b60-qFup4LMeSDw",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/ulDCZa8b60-qFup4LMeSDw",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/-fgqjdTsOU-DM0iDRmOBBw",
+  "Created": "2026-04-30T08:12:28.0375014Z",
+  "Updated": "2026-04-30T08:12:28.0375014Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

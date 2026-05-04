@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Training Specialist",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "xZ4qQGLTDEyzOuz4YIj2yg",
+  "Reference": "7VZTF7brdUePJe1ah2G08w/xZ4qQGLTDEyzOuz4YIj2yg",
+  "ParentRef": "7VZTF7brdUePJe1ah2G08w/8yrJ1axMS0GniOyN-bRySQ",
+  "Created": "2026-04-06T12:38:38.8351455Z",
+  "Updated": "2026-04-06T12:38:38.8351455Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

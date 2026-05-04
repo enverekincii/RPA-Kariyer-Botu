@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="eDQfRONoKkajnwB9qSqMFQ" Reference="7VZTF7brdUePJe1ah2G08w/44CB5PXAAkKgJiS_cSFa0A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/jobs/view/4398500692" CVScreenId="fa1fc674-3df8-4662-9ea1-d4b33a823bf1" CvType="AnyWordGroup" DesignTimeRectangle="422, 282, 606, 30" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='workspace' tag='P' idx='2' /&gt;" Guid="7dc3ef83-12ed-4db6-af0c-54f9dd4aa310" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RPA Developer | Sanko Holding | LinkedIn' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="fa1fc674-3df8-4662-9ea1-d4b33a823bf1" CvTextArea="426, 247, 138, 18" CvTextArgument="SANKO Sanko Holding" CvType="Text" DesignTimeRectangle="470, 244, 68, 21" FullSelectorArgument="&lt;webctrl parentid='workspace' tag='p' idx='1' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='workspace' tag='p' type='' class='_697e7577 _97915d0d _6e2a9bb0 _585d503b _417b72cc _659d747f c1651745 _393045bd b78f6dea _57d36c01 _45206e7e' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:text='' /&gt;" Guid="50047a01-8e12-41a1-96d9-25d0f39c6ea3" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="59f54b9c1d3c384bae20e75b82956a22.jpg" xmlns="">0CPJaDO5jPU2tlCjOReHZ-Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
